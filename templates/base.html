@@ -27,16 +27,17 @@
     <!-- Custom CSS -->
     <link href="{{ url_for('static', filename='css/neumorphism.css') }}" rel="stylesheet">
     <link href="{{ url_for('static', filename='css/main.css') }}" rel="stylesheet">
+    <link href="{{ url_for('static', filename='css/responsive.css') }}" rel="stylesheet">
     
     {% block extra_css %}{% endblock %}
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar navbar-expand-lg neumorphic-navbar fixed-top">
-        <div class="container">
-            <a class="navbar-brand d-flex align-items-center" href="{{ url_for('index') }}">
+    <!-- Enhanced Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-enhanced fixed-top">
+        <div class="container-fluid-responsive">
+            <a class="navbar-brand-enhanced d-flex align-items-center" href="{{ url_for('index') }}">
                 <div class="neumorphic-nav-link me-2">
-                    <i class="fas fa-solar-panel text-solar-orange"></i>
+                    <i class="fas fa-solar-panel text-primary-cyan"></i>
                 </div>
                 <span class="fw-bold">Solar Solutions Dubai</span>
             </a>
@@ -48,27 +49,27 @@
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item">
-                        <a class="neumorphic-nav-link {{ 'active' if request.endpoint == 'index' }}" href="{{ url_for('index') }}">
+                        <a class="nav-link-enhanced {{ 'active' if request.endpoint == 'index' }}" href="{{ url_for('index') }}">
                             <i class="fas fa-home me-1"></i>Home
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a class="neumorphic-nav-link {{ 'active' if request.endpoint == 'services' }}" href="{{ url_for('services') }}">
+                        <a class="nav-link-enhanced {{ 'active' if request.endpoint == 'services' }}" href="{{ url_for('services') }}">
                             <i class="fas fa-tools me-1"></i>Services
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a class="neumorphic-nav-link {{ 'active' if request.endpoint == 'training' }}" href="{{ url_for('training') }}">
+                        <a class="nav-link-enhanced {{ 'active' if request.endpoint == 'training' }}" href="{{ url_for('training') }}">
                             <i class="fas fa-graduation-cap me-1"></i>Training
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a class="neumorphic-nav-link {{ 'active' if request.endpoint == 'about' }}" href="{{ url_for('about') }}">
+                        <a class="nav-link-enhanced {{ 'active' if request.endpoint == 'about' }}" href="{{ url_for('about') }}">
                             <i class="fas fa-info-circle me-1"></i>About
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a class="neumorphic-nav-link {{ 'active' if request.endpoint == 'contact' }}" href="{{ url_for('contact') }}">
+                        <a class="nav-link-enhanced {{ 'active' if request.endpoint == 'contact' }}" href="{{ url_for('contact') }}">
                             <i class="fas fa-phone me-1"></i>Contact
                         </a>
                     </li>
@@ -231,6 +232,7 @@
     {% block extra_js %}{% endblock %}
     
     <!-- Custom JavaScript -->
+    <script src="{{ url_for('static', filename='js/animations.js') }}"></script>
     <script src="{{ url_for('static', filename='js/main.js') }}"></script>
     <script src="{{ url_for('static', filename='js/calculator.js') }}"></script>
     

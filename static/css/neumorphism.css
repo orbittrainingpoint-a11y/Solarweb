@@ -1,22 +1,27 @@
 /* Neumorphism Design System */
 :root {
-    /* Colors */
-    --neumorphism-bg: #F0F0F3;
+    /* Enhanced Cyan Color Palette */
+    --neumorphism-bg: #F0F4F7;
     --neumorphism-shadow-light: #FFFFFF;
-    --neumorphism-shadow-dark: #D1D9E6;
+    --neumorphism-shadow-dark: #D4DCE5;
+    --primary-cyan: #00BCD4;
+    --secondary-cyan: #00ACC1;
+    --light-cyan: #B2EBF2;
+    --dark-cyan: #006064;
     --solar-orange: #FF9A00;
     --energy-blue: #0078D4;
     --sustainable-green: #4CAF50;
     --gold-accent: #FFC107;
-    --text-primary: #2C3E50;
-    --text-secondary: #7F8C8D;
+    --text-primary: #263238;
+    --text-secondary: #546E7A;
     
-    /* Shadows */
-    --shadow-neumorphic: 20px 20px 60px #D1D9E6, -20px -20px 60px #FFFFFF;
-    --shadow-inset: inset 20px 20px 60px #D1D9E6, inset -20px -20px 60px #FFFFFF;
-    --shadow-pressed: inset 8px 8px 16px #D1D9E6, inset -8px -8px 16px #FFFFFF;
-    --shadow-subtle: 8px 8px 16px #D1D9E6, -8px -8px 16px #FFFFFF;
-    --shadow-hover: 15px 15px 30px #D1D9E6, -15px -15px 30px #FFFFFF;
+    /* Enhanced Shadows */
+    --shadow-neumorphic: 15px 15px 40px #D4DCE5, -15px -15px 40px #FFFFFF;
+    --shadow-inset: inset 15px 15px 40px #D4DCE5, inset -15px -15px 40px #FFFFFF;
+    --shadow-pressed: inset 6px 6px 12px #D4DCE5, inset -6px -6px 12px #FFFFFF;
+    --shadow-subtle: 6px 6px 16px #D4DCE5, -6px -6px 16px #FFFFFF;
+    --shadow-hover: 12px 12px 24px #D4DCE5, -12px -12px 24px #FFFFFF;
+    --shadow-card: 8px 8px 20px rgba(212, 220, 229, 0.6), -8px -8px 20px rgba(255, 255, 255, 0.8);
 }
 
 body {
@@ -83,7 +88,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .neumorphic-btn-primary {
-    background: linear-gradient(135deg, var(--solar-orange), #FF8C00);
+    background: linear-gradient(135deg, var(--primary-cyan), var(--secondary-cyan));
     color: white;
     box-shadow: var(--shadow-subtle);
 }
@@ -91,10 +96,11 @@ h1, h2, h3, h4, h5, h6 {
 .neumorphic-btn-primary:hover {
     color: white;
     box-shadow: var(--shadow-hover);
+    background: linear-gradient(135deg, var(--secondary-cyan), var(--dark-cyan));
 }
 
 .neumorphic-btn-secondary {
-    background: linear-gradient(135deg, var(--energy-blue), #0066CC);
+    background: linear-gradient(135deg, var(--solar-orange), #FF8C00);
     color: white;
     box-shadow: var(--shadow-subtle);
 }
@@ -102,6 +108,19 @@ h1, h2, h3, h4, h5, h6 {
 .neumorphic-btn-secondary:hover {
     color: white;
     box-shadow: var(--shadow-hover);
+}
+
+.neumorphic-btn-cyan {
+    background: linear-gradient(135deg, var(--light-cyan), var(--primary-cyan));
+    color: var(--dark-cyan);
+    box-shadow: var(--shadow-subtle);
+    font-weight: 600;
+}
+
+.neumorphic-btn-cyan:hover {
+    color: var(--dark-cyan);
+    box-shadow: var(--shadow-hover);
+    background: linear-gradient(135deg, var(--primary-cyan), var(--secondary-cyan));
 }
 
 /* Neumorphic Form Elements */

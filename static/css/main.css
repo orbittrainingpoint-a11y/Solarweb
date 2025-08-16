@@ -1,7 +1,19 @@
-/* Main Styles */
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;500;600&display=swap');
+/* Enhanced Main Styles with Cyan Theme */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap');
 
-/* Utility Classes */
+/* Enhanced Utility Classes */
+.text-primary-cyan {
+    color: var(--primary-cyan);
+}
+
+.text-secondary-cyan {
+    color: var(--secondary-cyan);
+}
+
+.text-dark-cyan {
+    color: var(--dark-cyan);
+}
+
 .text-solar-orange {
     color: var(--solar-orange);
 }
@@ -16,6 +28,14 @@
 
 .text-gold {
     color: var(--gold-accent);
+}
+
+.bg-gradient-primary-cyan {
+    background: linear-gradient(135deg, var(--primary-cyan), var(--secondary-cyan));
+}
+
+.bg-gradient-light-cyan {
+    background: linear-gradient(135deg, var(--light-cyan), var(--primary-cyan));
 }
 
 .bg-gradient-solar {
@@ -39,12 +59,56 @@
     padding: 3rem 0;
 }
 
-/* Hero Section Specific */
+/* Enhanced Hero Section - Single Screen Height */
+.hero-section {
+    min-height: 100vh;
+    max-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, rgba(240, 244, 247, 0.95), rgba(178, 235, 242, 0.1));
+    position: relative;
+    overflow: hidden;
+}
+
 .hero-background {
-    background: linear-gradient(rgba(240, 240, 243, 0.9), rgba(240, 240, 243, 0.9));
+    background: linear-gradient(135deg, var(--neumorphism-bg), var(--light-cyan));
     background-size: cover;
     background-position: center;
-    background-attachment: fixed;
+    position: relative;
+}
+
+.hero-content {
+    z-index: 2;
+    position: relative;
+}
+
+.hero-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+}
+
+.hero-subtitle {
+    font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+    font-weight: 400;
+    margin-bottom: 2rem;
+    color: var(--text-secondary);
+    line-height: 1.4;
+}
+
+.hero-cta-group {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+}
+
+@media (max-width: 768px) {
+    .hero-cta-group {
+        flex-direction: column;
+        align-items: center;
+    }
 }
 
 /* Service Grid */
