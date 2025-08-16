@@ -1,0 +1,459 @@
+{% extends "base.html" %}
+
+{% block title %}Solar Solutions Dubai - Premium Solar & Electrical Installation{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section hero-background" id="top">
+    <div class="container">
+        <div class="row align-items-center min-vh-100">
+            <div class="col-lg-6">
+                <div class="hero-content fade-in">
+                    <h1 class="display-4 fw-bold mb-4">
+                        Powering the Future of the 
+                        <span class="text-solar-orange">MENA Region</span>
+                    </h1>
+                    <p class="lead mb-4 text-muted">
+                        Premium Solar & Electrical Solutions with Expert Training. 
+                        Transform your energy future with Dubai's leading solar installation company.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3 mb-4">
+                        <a href="{{ url_for('contact') }}" class="neumorphic-btn neumorphic-btn-primary">
+                            <i class="fas fa-phone me-2"></i>Get Free Consultation
+                        </a>
+                        <a href="{{ url_for('services') }}" class="neumorphic-btn neumorphic-btn-secondary">
+                            <i class="fas fa-search me-2"></i>Explore Solutions
+                        </a>
+                    </div>
+                    <div class="row text-center">
+                        <div class="col-4">
+                            <div class="stats-counter">
+                                <div class="stats-number text-solar-orange" data-target="500">0</div>
+                                <div class="small text-muted">Projects Completed</div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="stats-counter">
+                                <div class="stats-number text-energy-blue" data-target="50">0</div>
+                                <div class="small text-muted">MW Installed</div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="stats-counter">
+                                <div class="stats-number text-sustainable-green" data-target="1000">0</div>
+                                <div class="small text-muted">Professionals Trained</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="calculator-widget scale-in">
+                    <h4 class="text-center mb-4">
+                        <i class="fas fa-calculator text-solar-orange me-2"></i>
+                        Solar Savings Calculator
+                    </h4>
+                    <div class="calculator-input-group">
+                        <label class="form-label">Monthly Electricity Bill (AED)</label>
+                        <input type="number" id="monthly-bill" class="neumorphic-input" placeholder="e.g., 800" min="1">
+                    </div>
+                    <div class="calculator-input-group">
+                        <label class="form-label">Property Size (sqm)</label>
+                        <div class="d-flex gap-2">
+                            <input type="number" id="property-size" class="neumorphic-input" placeholder="e.g., 200" min="1">
+                            <button type="button" id="estimate-property-size" class="neumorphic-btn">
+                                <i class="fas fa-ruler-combined"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <button type="button" id="calculate-savings" class="neumorphic-btn neumorphic-btn-primary w-100 mb-3">
+                        <i class="fas fa-calculator me-2"></i>Calculate Savings
+                    </button>
+                    <div id="calculator-results" style="display: none;"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Core Services Section -->
+<section class="section-padding">
+    <div class="container">
+        <div class="text-center mb-5 fade-in">
+            <h2 class="display-5 fw-bold mb-3">Our Core Services</h2>
+            <p class="lead text-muted">Comprehensive solar and electrical solutions for every need</p>
+        </div>
+        
+        <div class="service-grid">
+            <div class="service-card fade-in" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-icon">
+                    <i class="fas fa-solar-panel"></i>
+                </div>
+                <h4 class="mb-3">Solar & Electrical Installation</h4>
+                <p class="text-muted mb-4">
+                    Premium solar panel systems and electrical installations with cutting-edge technology 
+                    and professional expertise for residential and commercial properties.
+                </p>
+                <div class="row text-center mb-4">
+                    <div class="col-4">
+                        <div class="small text-solar-orange fw-bold">99%</div>
+                        <div class="small text-muted">Efficiency</div>
+                    </div>
+                    <div class="col-4">
+                        <div class="small text-solar-orange fw-bold">25Y</div>
+                        <div class="small text-muted">Warranty</div>
+                    </div>
+                    <div class="col-4">
+                        <div class="small text-solar-orange fw-bold">24/7</div>
+                        <div class="small text-muted">Support</div>
+                    </div>
+                </div>
+                <a href="{{ url_for('services') }}" class="neumorphic-btn w-100">
+                    <i class="fas fa-arrow-right me-2"></i>Learn More
+                </a>
+            </div>
+            
+            <div class="service-card fade-in" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <h4 class="mb-3">Corporate Training</h4>
+                <p class="text-muted mb-4">
+                    Professional certification programs and corporate training solutions for solar 
+                    installation, electrical safety, and renewable energy system design.
+                </p>
+                <div class="row text-center mb-4">
+                    <div class="col-4">
+                        <div class="small text-energy-blue fw-bold">12</div>
+                        <div class="small text-muted">Programs</div>
+                    </div>
+                    <div class="col-4">
+                        <div class="small text-energy-blue fw-bold">Expert</div>
+                        <div class="small text-muted">Trainers</div>
+                    </div>
+                    <div class="col-4">
+                        <div class="small text-energy-blue fw-bold">Online</div>
+                        <div class="small text-muted">Available</div>
+                    </div>
+                </div>
+                <a href="{{ url_for('training') }}" class="neumorphic-btn w-100">
+                    <i class="fas fa-arrow-right me-2"></i>View Programs
+                </a>
+            </div>
+            
+            <div class="service-card fade-in" data-aos="fade-up" data-aos-delay="300">
+                <div class="service-icon">
+                    <i class="fas fa-store"></i>
+                </div>
+                <h4 class="mb-3">Solar Store</h4>
+                <p class="text-muted mb-4">
+                    Complete range of solar products, components, and accessories from leading manufacturers. 
+                    Professional consultation and system design services included.
+                </p>
+                <div class="row text-center mb-4">
+                    <div class="col-4">
+                        <div class="small text-sustainable-green fw-bold">500+</div>
+                        <div class="small text-muted">Products</div>
+                    </div>
+                    <div class="col-4">
+                        <div class="small text-sustainable-green fw-bold">Top</div>
+                        <div class="small text-muted">Brands</div>
+                    </div>
+                    <div class="col-4">
+                        <div class="small text-sustainable-green fw-bold">Fast</div>
+                        <div class="small text-muted">Delivery</div>
+                    </div>
+                </div>
+                <a href="{{ url_for('store') }}" class="neumorphic-btn w-100">
+                    <i class="fas fa-arrow-right me-2"></i>Browse Products
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Project Showcase -->
+<section class="section-padding bg-light">
+    <div class="container">
+        <div class="text-center mb-5 fade-in">
+            <h2 class="display-5 fw-bold mb-3">Project Showcase</h2>
+            <p class="lead text-muted">Interactive map of our installations across the MENA region</p>
+        </div>
+        
+        <div class="row">
+            <div class="col-lg-8 mb-4">
+                <div class="map-container fade-in">
+                    <div id="project-map" style="height: 100%; background: linear-gradient(135deg, #FF9A00, #0078D4); border-radius: 20px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem;">
+                        <div class="text-center">
+                            <i class="fas fa-map-marked-alt fa-3x mb-3"></i>
+                            <br>Interactive Project Map
+                            <br><small>Hover over markers to see project details</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="neumorphic-card fade-in">
+                    <h5 class="text-solar-orange mb-4">Featured Projects</h5>
+                    <div class="mb-3">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h6 class="mb-1">Dubai Marina Tower</h6>
+                                <small class="text-muted">Commercial Solar - 2.5 MW</small>
+                            </div>
+                            <span class="badge bg-success">Completed</span>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h6 class="mb-1">Al Barsha Residence</h6>
+                                <small class="text-muted">Residential Solar - 850 kW</small>
+                            </div>
+                            <span class="badge bg-warning">In Progress</span>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <h6 class="mb-1">Sharjah Industrial Park</h6>
+                                <small class="text-muted">Industrial Solar - 5.2 MW</small>
+                            </div>
+                            <span class="badge bg-success">Completed</span>
+                        </div>
+                    </div>
+                    <a href="{{ url_for('about') }}#projects" class="neumorphic-btn w-100">
+                        <i class="fas fa-eye me-2"></i>View All Projects
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Client Testimonials -->
+<section class="section-padding">
+    <div class="container">
+        <div class="text-center mb-5 fade-in">
+            <h2 class="display-5 fw-bold mb-3">What Our Clients Say</h2>
+            <p class="lead text-muted">Real experiences from satisfied customers</p>
+        </div>
+        
+        <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-8">
+                            <div class="testimonial-card">
+                                <div class="testimonial-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="testimonial-quote">
+                                    "Solar Solutions Dubai transformed our energy costs completely. Professional installation, 
+                                    excellent customer service, and the solar calculator was incredibly accurate. Highly recommended!"
+                                </div>
+                                <div class="testimonial-author">Ahmed Al-Mansouri</div>
+                                <div class="testimonial-position">Villa Owner, Dubai Hills</div>
+                                <div class="mt-3">
+                                    <i class="fas fa-star text-gold"></i>
+                                    <i class="fas fa-star text-gold"></i>
+                                    <i class="fas fa-star text-gold"></i>
+                                    <i class="fas fa-star text-gold"></i>
+                                    <i class="fas fa-star text-gold"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-8">
+                            <div class="testimonial-card">
+                                <div class="testimonial-avatar">
+                                    <i class="fas fa-building"></i>
+                                </div>
+                                <div class="testimonial-quote">
+                                    "Outstanding commercial solar installation for our warehouse facility. The training programs 
+                                    for our maintenance team were comprehensive and professional."
+                                </div>
+                                <div class="testimonial-author">Sarah Johnson</div>
+                                <div class="testimonial-position">Facility Manager, Emirates Logistics</div>
+                                <div class="mt-3">
+                                    <i class="fas fa-star text-gold"></i>
+                                    <i class="fas fa-star text-gold"></i>
+                                    <i class="fas fa-star text-gold"></i>
+                                    <i class="fas fa-star text-gold"></i>
+                                    <i class="fas fa-star text-gold"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-8">
+                            <div class="testimonial-card">
+                                <div class="testimonial-avatar">
+                                    <i class="fas fa-graduation-cap"></i>
+                                </div>
+                                <div class="testimonial-quote">
+                                    "The corporate training program exceeded our expectations. Our team is now certified 
+                                    and confident in solar installation techniques. Excellent investment!"
+                                </div>
+                                <div class="testimonial-author">Dr. Khalid Hassan</div>
+                                <div class="testimonial-position">Technical Director, Green Energy Solutions</div>
+                                <div class="mt-3">
+                                    <i class="fas fa-star text-gold"></i>
+                                    <i class="fas fa-star text-gold"></i>
+                                    <i class="fas fa-star text-gold"></i>
+                                    <i class="fas fa-star text-gold"></i>
+                                    <i class="fas fa-star text-gold"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                <div class="neumorphic-btn">
+                    <i class="fas fa-chevron-left text-solar-orange"></i>
+                </div>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                <div class="neumorphic-btn">
+                    <i class="fas fa-chevron-right text-solar-orange"></i>
+                </div>
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- Sustainability Impact -->
+<section class="section-padding bg-light">
+    <div class="container">
+        <div class="text-center mb-5 fade-in">
+            <h2 class="display-5 fw-bold mb-3">Our Sustainability Impact</h2>
+            <p class="lead text-muted">Real-time environmental impact of our installations</p>
+        </div>
+        
+        <div class="row">
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="stats-counter fade-in" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stats-number text-sustainable-green" data-target="25000">0</div>
+                    <h6 class="mt-2">CO₂ Prevented (tons)</h6>
+                    <p class="text-muted small">Equivalent to planting 1.2M trees</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="stats-counter fade-in" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stats-number text-energy-blue" data-target="150">0</div>
+                    <h6 class="mt-2">GWh Generated</h6>
+                    <p class="text-muted small">Clean energy for 50,000 homes</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="stats-counter fade-in" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stats-number text-solar-orange" data-target="85">0</div>
+                    <h6 class="mt-2">Million AED Saved</h6>
+                    <p class="text-muted small">In electricity costs for clients</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="stats-counter fade-in" data-aos="fade-up" data-aos-delay="400">
+                    <div class="stats-number text-gold" data-target="98">0</div>
+                    <h6 class="mt-2">% Customer Satisfaction</h6>
+                    <p class="text-muted small">Based on 500+ reviews</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-5">
+            <a href="{{ url_for('about') }}#sustainability" class="neumorphic-btn neumorphic-btn-primary">
+                <i class="fas fa-leaf me-2"></i>Learn More About Our Impact
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Latest News -->
+<section class="section-padding">
+    <div class="container">
+        <div class="text-center mb-5 fade-in">
+            <h2 class="display-5 fw-bold mb-3">Latest News & Updates</h2>
+            <p class="lead text-muted">Stay informed about solar industry trends and our latest projects</p>
+        </div>
+        
+        <div class="row">
+            <div class="col-lg-4 mb-4">
+                <div class="neumorphic-card fade-in" data-aos="fade-up" data-aos-delay="100">
+                    <div class="product-image">
+                        <img src="https://pixabay.com/get/gc2e583fee33ea63e7ef9500152cfe95ee32f51ddf4c632057952de327608517bdb567ffd50634ca0e5d97a65652435d32e3cfa224b72829938839d23ea8ff249_1280.jpg" 
+                             alt="Solar Installation Dubai" class="img-fluid rounded">
+                    </div>
+                    <h5 class="mt-3 mb-2">UAE Solar Market Reaches New Heights</h5>
+                    <p class="text-muted small mb-3">
+                        The UAE solar market continues to grow with new government initiatives and technological advances...
+                    </p>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="small text-muted">Dec 15, 2024</span>
+                        <a href="#" class="neumorphic-btn">
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 mb-4">
+                <div class="neumorphic-card fade-in" data-aos="fade-up" data-aos-delay="200">
+                    <div class="product-image">
+                        <img src="https://pixabay.com/get/g454304b47844b8d456ab541fa35a4f2a57dcf5cfc9393a53271348cbab040671c65ee630addbf9260fabefb778c3a6c82b217f8ccb7dc74194fbee5a3511568e_1280.jpg" 
+                             alt="Training Program" class="img-fluid rounded">
+                    </div>
+                    <h5 class="mt-3 mb-2">New Training Certification Programs</h5>
+                    <p class="text-muted small mb-3">
+                        Introducing advanced certification programs for solar installation professionals...
+                    </p>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="small text-muted">Dec 10, 2024</span>
+                        <a href="#" class="neumorphic-btn">
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 mb-4">
+                <div class="neumorphic-card fade-in" data-aos="fade-up" data-aos-delay="300">
+                    <div class="product-image">
+                        <img src="https://pixabay.com/get/g9655ab8b3d3248e1f1723bb931059c512f36373d896fd27db136dde59f62fa1735c8c92896fad556b41089c370b2595a7d372ff281a2332838edd95aaa1a371b_1280.jpg" 
+                             alt="Technology Innovation" class="img-fluid rounded">
+                    </div>
+                    <h5 class="mt-3 mb-2">Next-Gen Solar Technology</h5>
+                    <p class="text-muted small mb-3">
+                        Exploring the latest innovations in solar panel efficiency and smart energy systems...
+                    </p>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="small text-muted">Dec 5, 2024</span>
+                        <a href="#" class="neumorphic-btn">
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-4">
+            <a href="#" class="neumorphic-btn neumorphic-btn-secondary">
+                <i class="fas fa-newspaper me-2"></i>View All News
+            </a>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+// Additional home page specific JavaScript can go here
+document.addEventListener('DOMContentLoaded', function() {
+    // Initialize any additional home page features
+});
+</script>
+{% endblock %}

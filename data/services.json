@@ -1,0 +1,245 @@
+{
+  "residential": [
+    {
+      "id": "residential_solar_basic",
+      "name": "Basic Residential Solar Package",
+      "description": "Entry-level solar solution for small homes and apartments",
+      "features": [
+        "3-5 kW system capacity",
+        "Monocrystalline solar panels",
+        "String inverter technology",
+        "Basic monitoring system",
+        "25-year panel warranty",
+        "Professional installation"
+      ],
+      "specifications": {
+        "Power Range": "3-5 kW",
+        "Panel Type": "Monocrystalline",
+        "Inverter": "String Inverter",
+        "Warranty": "25 years",
+        "Installation Time": "1-2 days"
+      },
+      "price_range": "15000-25000",
+      "roi_period": "6-8 years",
+      "savings_potential": "20-30%"
+    },
+    {
+      "id": "residential_solar_premium",
+      "name": "Premium Residential Solar Package",
+      "description": "High-efficiency solar solution with smart monitoring for larger homes",
+      "features": [
+        "5-10 kW system capacity",
+        "High-efficiency bifacial panels",
+        "Power optimizer technology",
+        "Smart monitoring and alerts",
+        "25-year comprehensive warranty",
+        "Professional installation and commissioning"
+      ],
+      "specifications": {
+        "Power Range": "5-10 kW",
+        "Panel Type": "Bifacial Monocrystalline",
+        "Inverter": "Power Optimizers",
+        "Efficiency": "21-22%",
+        "Warranty": "25 years",
+        "Installation Time": "2-3 days"
+      },
+      "price_range": "25000-45000",
+      "roi_period": "5-7 years",
+      "savings_potential": "30-50%"
+    }
+  ],
+  "commercial": [
+    {
+      "id": "commercial_solar_standard",
+      "name": "Commercial Solar Solution",
+      "description": "Scalable solar systems for offices, retail, and small commercial properties",
+      "features": [
+        "50-500 kW system capacity",
+        "Commercial-grade panels",
+        "Central inverter system",
+        "Advanced monitoring platform",
+        "Performance guarantees",
+        "Maintenance packages available"
+      ],
+      "specifications": {
+        "Power Range": "50-500 kW",
+        "Panel Type": "Commercial Grade",
+        "Inverter": "Central Inverter",
+        "Monitoring": "Advanced Platform",
+        "Warranty": "25 years",
+        "Installation Time": "1-4 weeks"
+      },
+      "price_range": "150000-1500000",
+      "roi_period": "3-5 years",
+      "savings_potential": "40-60%"
+    },
+    {
+      "id": "commercial_solar_enterprise",
+      "name": "Enterprise Solar Solution",
+      "description": "Large-scale solar installations for industrial and enterprise clients",
+      "features": [
+        "500 kW - 50 MW capacity",
+        "Tier-1 solar modules",
+        "Multiple inverter configurations",
+        "SCADA monitoring system",
+        "Performance optimization",
+        "Dedicated project management"
+      ],
+      "specifications": {
+        "Power Range": "500 kW - 50 MW",
+        "Panel Type": "Tier-1 Modules",
+        "Inverter": "Multiple Configurations",
+        "Monitoring": "SCADA System",
+        "Warranty": "25 years",
+        "Installation Time": "2-6 months"
+      },
+      "price_range": "custom",
+      "roi_period": "3-4 years",
+      "savings_potential": "50-70%"
+    }
+  ],
+  "electrical": [
+    {
+      "id": "electrical_maintenance",
+      "name": "Electrical Maintenance Services",
+      "description": "Comprehensive electrical maintenance for residential and commercial properties",
+      "features": [
+        "Preventive maintenance programs",
+        "Emergency repair services",
+        "System upgrades and retrofits",
+        "Safety inspections and compliance",
+        "24/7 support availability",
+        "Licensed and certified technicians"
+      ],
+      "specifications": {
+        "Service Type": "Maintenance & Repair",
+        "Availability": "24/7",
+        "Technicians": "Licensed & Certified",
+        "Response Time": "2-4 hours",
+        "Warranty": "1 year on repairs"
+      },
+      "price_range": "500-5000",
+      "service_level": "comprehensive",
+      "coverage": "residential_commercial"
+    },
+    {
+      "id": "smart_home_integration",
+      "name": "Smart Home Integration",
+      "description": "Intelligent home automation with solar integration and energy management",
+      "features": [
+        "Smart energy management systems",
+        "Home automation integration",
+        "Mobile app control",
+        "Voice assistant compatibility",
+        "Real-time energy monitoring",
+        "Automated load balancing"
+      ],
+      "specifications": {
+        "Control Method": "Mobile App & Voice",
+        "Compatibility": "Major Smart Home Platforms",
+        "Monitoring": "Real-time",
+        "Features": "Energy Optimization",
+        "Installation": "Professional Setup"
+      },
+      "price_range": "8000-20000",
+      "technology": "IoT_enabled",
+      "compatibility": "universal"
+    }
+  ],
+  "storage": [
+    {
+      "id": "residential_battery_storage",
+      "name": "Residential Battery Storage",
+      "description": "Home energy storage solutions for backup power and energy independence",
+      "features": [
+        "5-20 kWh storage capacity",
+        "Lithium-ion battery technology",
+        "Seamless backup power",
+        "Mobile monitoring app",
+        "10-year warranty",
+        "Professional installation"
+      ],
+      "specifications": {
+        "Capacity Range": "5-20 kWh",
+        "Battery Type": "Lithium-ion",
+        "Backup Power": "Automatic",
+        "Warranty": "10 years",
+        "Efficiency": "95%+"
+      },
+      "price_range": "20000-60000",
+      "backup_duration": "8-24 hours",
+      "cycle_life": "6000+"
+    },
+    {
+      "id": "commercial_battery_storage",
+      "name": "Commercial Battery Storage",
+      "description": "Large-scale energy storage for commercial and industrial applications",
+      "features": [
+        "50-1000 kWh storage capacity",
+        "Scalable modular design",
+        "Grid services capability",
+        "Advanced energy management",
+        "Commercial warranty",
+        "Professional commissioning"
+      ],
+      "specifications": {
+        "Capacity Range": "50-1000 kWh",
+        "Design": "Modular & Scalable",
+        "Grid Services": "Available",
+        "Management": "Advanced EMS",
+        "Warranty": "10-15 years"
+      },
+      "price_range": "custom",
+      "applications": ["peak_shaving", "backup_power", "grid_services"],
+      "scalability": "modular"
+    }
+  ],
+  "ev_charging": [
+    {
+      "id": "residential_ev_charging",
+      "name": "Home EV Charging Station",
+      "description": "Solar-powered electric vehicle charging for residential properties",
+      "features": [
+        "7-22 kW charging power",
+        "Solar integration capability",
+        "Smart scheduling features",
+        "Mobile app control",
+        "Weather-resistant design",
+        "Professional installation"
+      ],
+      "specifications": {
+        "Power Range": "7-22 kW",
+        "Connector Type": "Type 2",
+        "Smart Features": "App Control & Scheduling",
+        "Protection": "IP54 Weather Resistant",
+        "Integration": "Solar Compatible"
+      },
+      "price_range": "3000-8000",
+      "charging_speed": "fast",
+      "solar_integration": true
+    },
+    {
+      "id": "commercial_ev_charging",
+      "name": "Commercial EV Charging Network",
+      "description": "Multi-port EV charging solutions for businesses and public spaces",
+      "features": [
+        "Multiple charging ports",
+        "DC fast charging capability",
+        "Payment system integration",
+        "Network management platform",
+        "Solar canopy options",
+        "Professional installation and maintenance"
+      ],
+      "specifications": {
+        "Charging Type": "AC & DC Fast Charging",
+        "Ports": "2-8 per station",
+        "Payment": "Multiple Options",
+        "Management": "Cloud Platform",
+        "Solar Option": "Canopy Available"
+      },
+      "price_range": "custom",
+      "deployment": "network",
+      "management": "cloud_based"
+    }
+  ]
+}

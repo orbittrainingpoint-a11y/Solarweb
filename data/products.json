@@ -1,0 +1,307 @@
+{
+  "panels": [
+    {
+      "id": "panel_mono_320w",
+      "name": "Monocrystalline Solar Panel 320W",
+      "brand": "SunPower",
+      "model": "SPR-320E-WHT-D",
+      "category": "panels",
+      "image": "https://pixabay.com/get/g1f6a9b615c426d4dea4aff4dec89f4a8c01332c682deaa1eb3ca61434323806c18059d6d1f25cc1550fe0db981c301887ca40031fe5e8796a04ae98a828ec09f_1280.jpg",
+      "specifications": {
+        "Power Output": "320W",
+        "Efficiency": "19.8%",
+        "Cell Type": "Monocrystalline",
+        "Dimensions": "1956 × 992 × 40 mm",
+        "Weight": "18.6 kg",
+        "Temperature Coefficient": "-0.38%/°C"
+      },
+      "price": "450",
+      "original_price": "520",
+      "stock_status": "in_stock",
+      "warranty": "25 years",
+      "featured": true,
+      "description": "High-efficiency monocrystalline solar panel with excellent performance in high-temperature conditions."
+    },
+    {
+      "id": "panel_mono_400w",
+      "name": "Monocrystalline Solar Panel 400W",
+      "brand": "LG Solar",
+      "model": "LG400N2W-A5",
+      "category": "panels",
+      "image": "https://pixabay.com/get/g5701e4a4af96a26ea607d795300bd4bf4def309176793008d2c7efb3d09d14f8fbf3017efafeb5762e4e93fe2822e0987d1f3e9c1fec83fa8672446c5b4d97a7_1280.jpg",
+      "specifications": {
+        "Power Output": "400W",
+        "Efficiency": "20.8%",
+        "Cell Type": "Monocrystalline",
+        "Dimensions": "2024 × 1024 × 40 mm",
+        "Weight": "22.0 kg",
+        "Temperature Coefficient": "-0.36%/°C"
+      },
+      "price": "580",
+      "stock_status": "in_stock",
+      "warranty": "25 years",
+      "featured": false,
+      "description": "Premium high-efficiency solar panel with excellent durability and performance guarantee."
+    },
+    {
+      "id": "panel_bifacial_450w",
+      "name": "Bifacial Solar Panel 450W",
+      "brand": "Jinko Solar",
+      "model": "JKM450M-6RL3-BD",
+      "category": "panels",
+      "image": "https://pixabay.com/get/g5b2ced9dfc08b688f46fc1083dbfaafc8e1c12ca278c010a288522838be4cb065d983b303e7a4d64772640a9c034a4d1711da5913a21ddb6da96445fa8dc2f72_1280.jpg",
+      "specifications": {
+        "Power Output": "450W",
+        "Efficiency": "21.2%",
+        "Cell Type": "Bifacial Monocrystalline",
+        "Dimensions": "2094 × 1038 × 35 mm",
+        "Weight": "24.5 kg",
+        "Bifaciality": "85%"
+      },
+      "price": "650",
+      "stock_status": "in_stock",
+      "warranty": "25 years",
+      "featured": true,
+      "description": "Advanced bifacial solar panel that generates power from both sides for increased energy yield."
+    }
+  ],
+  "inverters": [
+    {
+      "id": "inverter_string_5kw",
+      "name": "String Inverter 5kW",
+      "brand": "SMA Solar",
+      "model": "SB 5.0-1SP-US-40",
+      "category": "inverters",
+      "image": "https://pixabay.com/get/gc9fecb9d94c624ba9ce5141e4313a855a559396ec55075a0b6110d9d8d95ec3b1caee0a9b3c4719fd4f13becde99c2e7fd9c4b6d695b12166ac1222cb5e4067c_1280.jpg",
+      "specifications": {
+        "Power Output": "5000W",
+        "Efficiency": "97.7%",
+        "Input Voltage": "80-600V DC",
+        "MPPT Trackers": "2",
+        "Protection": "IP65",
+        "Display": "Bluetooth enabled"
+      },
+      "price": "1200",
+      "stock_status": "in_stock",
+      "warranty": "10 years",
+      "featured": false,
+      "description": "High-efficiency string inverter with advanced monitoring capabilities and robust design."
+    },
+    {
+      "id": "inverter_micro_300w",
+      "name": "Microinverter 300W",
+      "brand": "Enphase",
+      "model": "IQ7+",
+      "category": "inverters",
+      "image": "https://pixabay.com/get/gc30a909e7d2966760d340a1971a6d95b1074cfd94e5bac9e47383438a1a07f27b891fc4e21a074e47762b706a127b293514ea3c55ad0329c51f5280b79164ad2_1280.jpg",
+      "specifications": {
+        "Power Output": "300W",
+        "Efficiency": "97.0%",
+        "Input Voltage": "16-60V DC",
+        "Communication": "Built-in wireless",
+        "Protection": "IP67",
+        "Monitoring": "Panel-level"
+      },
+      "price": "180",
+      "stock_status": "in_stock",
+      "warranty": "25 years",
+      "featured": true,
+      "description": "Panel-level microinverter with industry-leading warranty and superior monitoring capabilities."
+    },
+    {
+      "id": "inverter_hybrid_10kw",
+      "name": "Hybrid Inverter 10kW",
+      "brand": "Fronius",
+      "model": "Primo GEN24 10.0 Plus",
+      "category": "inverters",
+      "image": "https://pixabay.com/get/gd950a1f5ee6b43f13a0e4c5bd2a98549f77d864b5dd92568b1ddf7688650ce88e93a60ff4f8320a6e03ff721151bab582fd112ca8b956ab974bf9870cb9f0e1c_1280.jpg",
+      "specifications": {
+        "Power Output": "10000W",
+        "Efficiency": "98.1%",
+        "Battery Compatible": "Yes",
+        "MPPT Trackers": "2",
+        "Emergency Power": "3000W",
+        "Communication": "WLAN, Ethernet"
+      },
+      "price": "2800",
+      "stock_status": "low_stock",
+      "warranty": "10 years",
+      "featured": true,
+      "description": "Advanced hybrid inverter with battery storage capability and emergency power supply function."
+    }
+  ],
+  "batteries": [
+    {
+      "id": "battery_tesla_powerwall2",
+      "name": "Tesla Powerwall 2",
+      "brand": "Tesla",
+      "model": "Powerwall 2",
+      "category": "batteries",
+      "image": "https://pixabay.com/get/gc9fecb9d94c624ba9ce5141e4313a855a559396ec55075a0b6110d9d8d95ec3b1caee0a9b3c4719fd4f13becde99c2e7fd9c4b6d695b12166ac1222cb5e4067c_1280.jpg",
+      "specifications": {
+        "Capacity": "13.5 kWh",
+        "Power Output": "5 kW continuous",
+        "Efficiency": "90%",
+        "Voltage": "350-450V DC",
+        "Installation": "Wall or floor mounted",
+        "Operating Temp": "-20°C to 50°C"
+      },
+      "price": "8500",
+      "stock_status": "in_stock",
+      "warranty": "10 years",
+      "featured": true,
+      "description": "Integrated battery system with built-in inverter for seamless home energy storage."
+    },
+    {
+      "id": "battery_lg_chem_10kwh",
+      "name": "LG Chem RESU 10H",
+      "brand": "LG Chem",
+      "model": "RESU10H",
+      "category": "batteries",
+      "image": "https://pixabay.com/get/gc30a909e7d2966760d340a1971a6d95b1074cfd94e5bac9e47383438a1a07f27b891fc4e21a074e47762b706a127b293514ea3c55ad0329c51f5280b79164ad2_1280.jpg",
+      "specifications": {
+        "Capacity": "9.8 kWh",
+        "Voltage": "400V",
+        "Cycles": "6000+",
+        "Efficiency": "95%",
+        "Installation": "Wall mounted",
+        "Weight": "62 kg"
+      },
+      "price": "6200",
+      "stock_status": "in_stock",
+      "warranty": "10 years",
+      "featured": false,
+      "description": "Compact lithium-ion battery system with high energy density and long cycle life."
+    },
+    {
+      "id": "battery_byd_15kwh",
+      "name": "BYD Battery-Box Premium HVS",
+      "brand": "BYD",
+      "model": "B-Box HVS 15.4",
+      "category": "batteries",
+      "image": "https://pixabay.com/get/gd950a1f5ee6b43f13a0e4c5bd2a98549f77d864b5dd92568b1ddf7688650ce88e93a60ff4f8320a6e03ff721151bab582fd112ca8b956ab974bf9870cb9f0e1c_1280.jpg",
+      "specifications": {
+        "Capacity": "15.4 kWh",
+        "Voltage": "512V",
+        "Modules": "Stackable design",
+        "Efficiency": "96%",
+        "Installation": "Floor mounted",
+        "Communication": "CAN bus"
+      },
+      "price": "9800",
+      "stock_status": "in_stock",
+      "warranty": "10 years",
+      "featured": false,
+      "description": "Modular high-voltage battery system with excellent scalability and performance."
+    }
+  ],
+  "monitoring": [
+    {
+      "id": "monitoring_solaredge_system",
+      "name": "SolarEdge Monitoring System",
+      "brand": "SolarEdge",
+      "model": "SE-MTR240-0-000-S1",
+      "category": "monitoring",
+      "image": "https://pixabay.com/get/gc9fecb9d94c624ba9ce5141e4313a855a559396ec55075a0b6110d9d8d95ec3b1caee0a9b3c4719fd4f13becde99c2e7fd9c4b6d695b12166ac1222cb5e4067c_1280.jpg",
+      "specifications": {
+        "Communication": "Wireless/Ethernet",
+        "Monitoring Level": "Module-level",
+        "Data Storage": "25 years",
+        "Mobile App": "iOS/Android",
+        "Alerts": "Email/SMS",
+        "API Access": "Available"
+      },
+      "price": "450",
+      "stock_status": "in_stock",
+      "warranty": "5 years",
+      "featured": true,
+      "description": "Comprehensive monitoring solution with module-level visibility and performance analytics."
+    },
+    {
+      "id": "monitoring_enphase_envoy",
+      "name": "Enphase Envoy Communications Gateway",
+      "brand": "Enphase",
+      "model": "ENV-IQ-AM1-240",
+      "category": "monitoring",
+      "image": "https://pixabay.com/get/gc30a909e7d2966760d340a1971a6d95b1074cfd94e5bac9e47383438a1a07f27b891fc4e21a074e47762b706a127b293514ea3c55ad0329c51f5280b79164ad2_1280.jpg",
+      "specifications": {
+        "Communication": "Wireless mesh network",
+        "Data Collection": "Every 15 minutes",
+        "Storage": "Local and cloud",
+        "Interface": "Web portal",
+        "Integration": "Smart home systems",
+        "Installation": "Indoor/outdoor"
+      },
+      "price": "350",
+      "stock_status": "in_stock",
+      "warranty": "5 years",
+      "featured": false,
+      "description": "Advanced communication gateway for Enphase microinverter systems with smart home integration."
+    }
+  ],
+  "accessories": [
+    {
+      "id": "mounting_roof_aluminum",
+      "name": "Aluminum Roof Mounting System",
+      "brand": "Unirac",
+      "model": "SolarMount",
+      "category": "accessories",
+      "image": "https://pixabay.com/get/gd950a1f5ee6b43f13a0e4c5bd2a98549f77d864b5dd92568b1ddf7688650ce88e93a60ff4f8320a6e03ff721151bab582fd112ca8b956ab974bf9870cb9f0e1c_1280.jpg",
+      "specifications": {
+        "Material": "Aluminum 6005-T5",
+        "Roof Type": "Tile/Metal",
+        "Panel Support": "Up to 2m modules",
+        "Wind Load": "Up to 200 km/h",
+        "Installation": "Pre-assembled components",
+        "Warranty": "20 years"
+      },
+      "price": "85",
+      "stock_status": "in_stock",
+      "warranty": "20 years",
+      "featured": false,
+      "description": "Durable aluminum mounting system suitable for various roof types with easy installation."
+    },
+    {
+      "id": "cable_dc_6mm",
+      "name": "DC Solar Cable 6mm²",
+      "brand": "Lapp",
+      "model": "ÖLFLEX SOLAR",
+      "category": "accessories",
+      "image": "https://pixabay.com/get/gc9fecb9d94c624ba9ce5141e4313a855a559396ec55075a0b6110d9d8d95ec3b1caee0a9b3c4719fd4f13becde99c2e7fd9c4b6d695b12166ac1222cb5e4067c_1280.jpg",
+      "specifications": {
+        "Cross Section": "6 mm²",
+        "Voltage Rating": "1500V DC",
+        "Temperature Range": "-40°C to +125°C",
+        "UV Resistance": "25+ years",
+        "Connector": "MC4 compatible",
+        "Length": "Per meter"
+      },
+      "price": "12",
+      "stock_status": "in_stock",
+      "warranty": "25 years",
+      "featured": false,
+      "description": "High-quality DC cable specifically designed for solar installations with excellent weather resistance."
+    },
+    {
+      "id": "surge_protector_dc",
+      "name": "DC Surge Protection Device",
+      "brand": "Phoenix Contact",
+      "model": "VAL-MS 1000DC",
+      "category": "accessories",
+      "image": "https://pixabay.com/get/gc30a909e7d2966760d340a1971a6d95b1074cfd94e5bac9e47383438a1a07f27b891fc4e21a074e47762b706a127b293514ea3c55ad0329c51f5280b79164ad2_1280.jpg",
+      "specifications": {
+        "Protection Level": "Type 2",
+        "Voltage Rating": "1000V DC",
+        "Max Current": "40 kA",
+        "Response Time": "<100 ns",
+        "Installation": "DIN rail mount",
+        "Status Indication": "Visual indicators"
+      },
+      "price": "180",
+      "stock_status": "in_stock",
+      "warranty": "5 years",
+      "featured": false,
+      "description": "Professional-grade surge protection device to safeguard DC components from lightning and surges."
+    }
+  ]
+}

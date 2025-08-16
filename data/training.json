@@ -1,0 +1,416 @@
+{
+  "certification_programs": [
+    {
+      "id": "solar_installation_cert",
+      "name": "Solar Installation Certification",
+      "category": "certification",
+      "level": "intermediate",
+      "duration_days": 5,
+      "cpd_credits": 20,
+      "price": 2500,
+      "max_participants": 15,
+      "description": "Comprehensive certification program covering solar PV system installation, safety protocols, and industry best practices.",
+      "learning_objectives": [
+        "Understand solar PV technology and system components",
+        "Master safe installation practices and procedures",
+        "Learn electrical connections and system commissioning",
+        "Understand code requirements and permit processes",
+        "Develop troubleshooting and maintenance skills"
+      ],
+      "curriculum": [
+        {
+          "day": 1,
+          "title": "Solar Fundamentals",
+          "topics": [
+            "Solar energy principles",
+            "PV cell technology",
+            "System components overview",
+            "Site assessment basics"
+          ]
+        },
+        {
+          "day": 2,
+          "title": "System Design",
+          "topics": [
+            "Load analysis and sizing",
+            "Component selection",
+            "System configuration",
+            "Shading analysis"
+          ]
+        },
+        {
+          "day": 3,
+          "title": "Safety & Installation",
+          "topics": [
+            "Safety protocols and PPE",
+            "Roof assessment",
+            "Mounting systems",
+            "Panel installation techniques"
+          ]
+        },
+        {
+          "day": 4,
+          "title": "Electrical Work",
+          "topics": [
+            "DC and AC wiring",
+            "Inverter installation",
+            "Grounding and bonding",
+            "Protection devices"
+          ]
+        },
+        {
+          "day": 5,
+          "title": "Commissioning & Testing",
+          "topics": [
+            "System testing procedures",
+            "Performance verification",
+            "Documentation requirements",
+            "Certification exam"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "Basic electrical knowledge",
+        "1+ years electrical experience recommended",
+        "Physical ability to work at heights"
+      ],
+      "certification": "NABCEP Associate level equivalent",
+      "next_sessions": [
+        "2025-02-15",
+        "2025-03-15",
+        "2025-04-12"
+      ]
+    },
+    {
+      "id": "electrical_safety",
+      "name": "Electrical Safety Compliance",
+      "category": "safety",
+      "level": "beginner",
+      "duration_days": 3,
+      "cpd_credits": 15,
+      "price": 1800,
+      "max_participants": 20,
+      "description": "Essential safety training for electrical work environments, covering UAE regulations and international safety standards.",
+      "learning_objectives": [
+        "Identify electrical hazards and risks",
+        "Implement proper safety procedures",
+        "Use personal protective equipment correctly",
+        "Understand UAE electrical safety regulations",
+        "Develop emergency response skills"
+      ],
+      "curriculum": [
+        {
+          "day": 1,
+          "title": "Electrical Hazards",
+          "topics": [
+            "Types of electrical hazards",
+            "Arc flash and shock risks",
+            "Environmental factors",
+            "Risk assessment methods"
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Safety Procedures",
+          "topics": [
+            "Lockout/Tagout procedures",
+            "Personal protective equipment",
+            "Safe work practices",
+            "Tool safety and inspection"
+          ]
+        },
+        {
+          "day": 3,
+          "title": "Regulations & Emergency Response",
+          "topics": [
+            "UAE electrical codes",
+            "OSHA standards",
+            "Emergency procedures",
+            "Incident reporting"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "No prior experience required",
+        "Basic understanding of electricity helpful"
+      ],
+      "certification": "UAE Electrical Safety Certificate",
+      "next_sessions": [
+        "2025-02-08",
+        "2025-02-22",
+        "2025-03-08"
+      ]
+    },
+    {
+      "id": "system_design",
+      "name": "System Design & Engineering",
+      "category": "design",
+      "level": "advanced",
+      "duration_days": 7,
+      "cpd_credits": 30,
+      "price": 3500,
+      "max_participants": 12,
+      "description": "Advanced course on solar system design, engineering calculations, and software tools for optimal system performance.",
+      "learning_objectives": [
+        "Master system sizing and design principles",
+        "Use professional design software tools",
+        "Perform detailed financial analysis",
+        "Understand grid integration requirements",
+        "Develop technical documentation skills"
+      ],
+      "curriculum": [
+        {
+          "day": 1,
+          "title": "Design Fundamentals",
+          "topics": [
+            "Solar resource assessment",
+            "Load analysis techniques",
+            "System sizing methodology",
+            "Performance modeling"
+          ]
+        },
+        {
+          "day": 2,
+          "title": "Software Tools - PVsyst",
+          "topics": [
+            "PVsyst interface and setup",
+            "Site data and meteorology",
+            "System configuration",
+            "Shading analysis tools"
+          ]
+        },
+        {
+          "day": 3,
+          "title": "Advanced PVsyst",
+          "topics": [
+            "Advanced modeling features",
+            "Batch simulations",
+            "Optimization techniques",
+            "Report generation"
+          ]
+        },
+        {
+          "day": 4,
+          "title": "Grid Integration",
+          "topics": [
+            "Grid-tie requirements",
+            "Utility interconnection",
+            "Net metering concepts",
+            "Grid code compliance"
+          ]
+        },
+        {
+          "day": 5,
+          "title": "Financial Modeling",
+          "topics": [
+            "Economic analysis methods",
+            "LCOE calculations",
+            "Financial modeling tools",
+            "Risk assessment"
+          ]
+        },
+        {
+          "day": 6,
+          "title": "Advanced Topics",
+          "topics": [
+            "Energy storage integration",
+            "Microgrid design",
+            "Smart grid technologies",
+            "Future trends"
+          ]
+        },
+        {
+          "day": 7,
+          "title": "Project Design",
+          "topics": [
+            "Capstone design project",
+            "Peer review sessions",
+            "Technical presentations",
+            "Final assessment"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "Solar Installation Certification",
+        "2+ years solar industry experience",
+        "Engineering background preferred"
+      ],
+      "certification": "Advanced Solar Design Certificate",
+      "next_sessions": [
+        "2025-03-01",
+        "2025-04-05",
+        "2025-05-10"
+      ]
+    }
+  ],
+  "corporate_packages": [
+    {
+      "id": "starter_package",
+      "name": "Starter Package",
+      "target_size": "5-15 employees",
+      "price": 12000,
+      "duration_weeks": 4,
+      "included_programs": [
+        "Basic Solar Awareness (2 days)",
+        "Electrical Safety Training (2 days)",
+        "Hands-on Installation Workshop (2 days)"
+      ],
+      "features": [
+        "Basic dashboard access",
+        "Progress tracking",
+        "Digital certificates",
+        "Email support",
+        "Standard materials"
+      ],
+      "customization": "limited"
+    },
+    {
+      "id": "professional_package",
+      "name": "Professional Package",
+      "target_size": "16-50 employees",
+      "price": 28000,
+      "duration_weeks": 8,
+      "included_programs": [
+        "Solar Installation Certification (5 days)",
+        "Electrical Safety Compliance (3 days)",
+        "Maintenance & Troubleshooting (4 days)",
+        "Project Management Basics (3 days)"
+      ],
+      "features": [
+        "Advanced dashboard",
+        "Detailed progress analytics",
+        "Digital and printed certificates",
+        "Dedicated support manager",
+        "Premium materials and tools",
+        "Customizable curriculum"
+      ],
+      "customization": "moderate"
+    },
+    {
+      "id": "enterprise_package",
+      "name": "Enterprise Package",
+      "target_size": "50+ employees",
+      "price": "custom",
+      "duration_weeks": "flexible",
+      "included_programs": [
+        "Full certification suite",
+        "Custom training modules",
+        "Leadership development",
+        "Train-the-trainer programs"
+      ],
+      "features": [
+        "Full-featured enterprise dashboard",
+        "Advanced analytics and reporting",
+        "White-label certificates",
+        "Dedicated account manager",
+        "On-site training options",
+        "API access for HR systems",
+        "Quarterly business reviews"
+      ],
+      "customization": "full"
+    }
+  ],
+  "instructors": [
+    {
+      "id": "ahmed_al_rashid",
+      "name": "Dr. Ahmed Al-Rashid",
+      "title": "Senior Solar Engineer",
+      "specialties": [
+        "System Design",
+        "Grid Integration",
+        "Performance Analysis"
+      ],
+      "experience_years": 15,
+      "education": [
+        "PhD in Electrical Engineering",
+        "ADNOC Technical Institute"
+      ],
+      "certifications": [
+        "NABCEP PV Installation Professional",
+        "IEC 61730 Certified",
+        "Project Management Professional (PMP)"
+      ],
+      "languages": ["English", "Arabic"],
+      "bio": "Dr. Ahmed brings over 15 years of experience in renewable energy systems design and implementation. He has led major solar projects across the MENA region and published extensively on solar technology integration."
+    },
+    {
+      "id": "sarah_johnson",
+      "name": "Sarah Johnson",
+      "title": "Safety Training Specialist",
+      "specialties": [
+        "Electrical Safety",
+        "Risk Assessment",
+        "Compliance Training"
+      ],
+      "experience_years": 12,
+      "education": [
+        "MS in Occupational Safety",
+        "University of Houston"
+      ],
+      "certifications": [
+        "Certified Safety Professional (CSP)",
+        "OSHA 30-Hour Trainer",
+        "NEBOSH International Diploma"
+      ],
+      "languages": ["English"],
+      "bio": "Sarah is a certified safety professional with extensive experience in developing and delivering safety training programs for the energy sector. She has trained over 2,000 professionals in electrical safety practices."
+    },
+    {
+      "id": "khalid_hassan",
+      "name": "Eng. Khalid Hassan",
+      "title": "Project Management Expert",
+      "specialties": [
+        "Project Management",
+        "Quality Control",
+        "Team Leadership"
+      ],
+      "experience_years": 20,
+      "education": [
+        "BS in Civil Engineering",
+        "American University of Dubai"
+      ],
+      "certifications": [
+        "Project Management Professional (PMP)",
+        "Six Sigma Black Belt",
+        "PRINCE2 Practitioner"
+      ],
+      "languages": ["English", "Arabic", "Hindi"],
+      "bio": "Khalid has successfully managed renewable energy projects worth over $500M across the MENA region. His expertise in project management and team leadership makes him an exceptional instructor for complex technical programs."
+    }
+  ],
+  "training_facilities": [
+    {
+      "location": "Dubai Training Center",
+      "address": "Business Bay Tower, Level 10, Dubai, UAE",
+      "capacity": 50,
+      "features": [
+        "Modern classroom facilities",
+        "Hands-on training lab",
+        "Rooftop installation area",
+        "Virtual reality simulation",
+        "High-speed internet",
+        "Audio-visual equipment"
+      ],
+      "equipment": [
+        "Solar panels and components",
+        "Installation tools and safety equipment",
+        "Measurement and testing instruments",
+        "Computer workstations",
+        "3D modeling software"
+      ]
+    },
+    {
+      "location": "Mobile Training Unit",
+      "description": "Fully equipped mobile training facility for on-site corporate training",
+      "capacity": 20,
+      "features": [
+        "Portable classroom setup",
+        "Mobile hands-on training equipment",
+        "Satellite internet connectivity",
+        "Generator power supply",
+        "Climate controlled environment"
+      ],
+      "availability": "Available for corporate clients with 50+ participants"
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Solar Solutions Dubai - Premium Solar & Electrical Installation{% endblock %}</title>
+    
+    <!-- Meta Tags -->
+    <meta name="description" content="{% block description %}Leading solar and electrical installation company in Dubai. Premium solutions, expert training, and sustainable energy systems for the MENA region.{% endblock %}">
+    <meta name="keywords" content="solar installation Dubai, electrical services UAE, solar training, renewable energy MENA">
+    <meta name="author" content="Solar Solutions Dubai">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="{% block og_title %}Solar Solutions Dubai{% endblock %}">
+    <meta property="og:description" content="{% block og_description %}Premium Solar & Electrical Solutions with Expert Training{% endblock %}">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ request.url }}">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='%23FF9A00'/><path d='M30 30 L70 30 L60 50 L70 70 L30 70 L40 50 Z' fill='white'/></svg>">
+    
+    <!-- CSS Libraries -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link href="{{ url_for('static', filename='css/neumorphism.css') }}" rel="stylesheet">
+    <link href="{{ url_for('static', filename='css/main.css') }}" rel="stylesheet">
+    
+    {% block extra_css %}{% endblock %}
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg neumorphic-navbar fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="{{ url_for('index') }}">
+                <div class="neumorphic-nav-link me-2">
+                    <i class="fas fa-solar-panel text-solar-orange"></i>
+                </div>
+                <span class="fw-bold">Solar Solutions Dubai</span>
+            </a>
+            
+            <button class="navbar-toggler neumorphic-btn" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="neumorphic-nav-link {{ 'active' if request.endpoint == 'index' }}" href="{{ url_for('index') }}">
+                            <i class="fas fa-home me-1"></i>Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="neumorphic-nav-link {{ 'active' if request.endpoint == 'services' }}" href="{{ url_for('services') }}">
+                            <i class="fas fa-tools me-1"></i>Services
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="neumorphic-nav-link {{ 'active' if request.endpoint == 'training' }}" href="{{ url_for('training') }}">
+                            <i class="fas fa-graduation-cap me-1"></i>Training
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="neumorphic-nav-link {{ 'active' if request.endpoint == 'about' }}" href="{{ url_for('about') }}">
+                            <i class="fas fa-info-circle me-1"></i>About
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="neumorphic-nav-link {{ 'active' if request.endpoint == 'contact' }}" href="{{ url_for('contact') }}">
+                            <i class="fas fa-phone me-1"></i>Contact
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="neumorphic-nav-link {{ 'active' if request.endpoint == 'store' }}" href="{{ url_for('store') }}">
+                            <i class="fas fa-store me-1"></i>Store
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content" style="padding-top: 100px;">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+            {% if messages %}
+                {% for category, message in messages %}
+                    <div class="container">
+                        <div class="alert alert-neumorphic alert-{{ 'success' if category == 'success' else 'info' }} alert-dismissible fade show" role="alert">
+                            <i class="fas fa-{{ 'check-circle' if category == 'success' else 'info-circle' }} me-2"></i>
+                            {{ message }}
+                            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                        </div>
+                    </div>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+        
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="neumorphic-card">
+                        <h5 class="text-solar-orange mb-3">
+                            <i class="fas fa-solar-panel me-2"></i>Solar Solutions Dubai
+                        </h5>
+                        <p class="text-muted">
+                            Leading provider of premium solar and electrical solutions in the MENA region, 
+                            committed to sustainable energy and professional excellence.
+                        </p>
+                        <div class="d-flex gap-3">
+                            <a href="#" class="neumorphic-btn" title="Facebook">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                            <a href="#" class="neumorphic-btn" title="LinkedIn">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="#" class="neumorphic-btn" title="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="neumorphic-btn" title="Twitter">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <div class="neumorphic-card">
+                        <h6 class="text-energy-blue mb-3">Services</h6>
+                        <div class="footer-links">
+                            <a href="{{ url_for('services') }}#solar" class="footer-link">Solar Installation</a>
+                            <a href="{{ url_for('services') }}#electrical" class="footer-link">Electrical Services</a>
+                            <a href="{{ url_for('services') }}#maintenance" class="footer-link">Maintenance</a>
+                            <a href="{{ url_for('services') }}#commercial" class="footer-link">Commercial Solutions</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <div class="neumorphic-card">
+                        <h6 class="text-energy-blue mb-3">Training</h6>
+                        <div class="footer-links">
+                            <a href="{{ url_for('training') }}#certification" class="footer-link">Solar Certification</a>
+                            <a href="{{ url_for('training') }}#safety" class="footer-link">Safety Training</a>
+                            <a href="{{ url_for('training') }}#design" class="footer-link">System Design</a>
+                            <a href="{{ url_for('training') }}#corporate" class="footer-link">Corporate Programs</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <div class="neumorphic-card">
+                        <h6 class="text-energy-blue mb-3">Company</h6>
+                        <div class="footer-links">
+                            <a href="{{ url_for('about') }}" class="footer-link">About Us</a>
+                            <a href="{{ url_for('about') }}#team" class="footer-link">Our Team</a>
+                            <a href="{{ url_for('about') }}#careers" class="footer-link">Careers</a>
+                            <a href="{{ url_for('contact') }}" class="footer-link">Contact</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <div class="neumorphic-card">
+                        <h6 class="text-energy-blue mb-3">Contact Info</h6>
+                        <div class="footer-links">
+                            <a href="tel:+971501234567" class="footer-link">
+                                <i class="fas fa-phone me-2"></i>+971 50 123 4567
+                            </a>
+                            <a href="mailto:info@solarsolutionsdubai.com" class="footer-link">
+                                <i class="fas fa-envelope me-2"></i>info@solarsolutions.ae
+                            </a>
+                            <div class="footer-link">
+                                <i class="fas fa-map-marker-alt me-2"></i>Dubai, UAE
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Newsletter -->
+            <div class="row mt-4">
+                <div class="col-12">
+                    <div class="newsletter-section">
+                        <h4 class="text-solar-orange mb-3">Stay Updated</h4>
+                        <p class="text-muted mb-4">Get the latest news about solar technology and exclusive offers.</p>
+                        <form id="newsletter-form" class="newsletter-input">
+                            <input type="email" name="email" class="neumorphic-input" placeholder="Enter your email" required>
+                            <button type="submit" class="neumorphic-btn neumorphic-btn-primary">
+                                <i class="fas fa-paper-plane me-2"></i>Subscribe
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <div class="row mt-4">
+                <div class="col-12">
+                    <div class="neumorphic-card text-center">
+                        <p class="mb-0 text-muted">
+                            &copy; {{ moment().format('YYYY') if moment else '2025' }} Solar Solutions Dubai. All rights reserved. 
+                            <span class="mx-2">|</span>
+                            <a href="#" class="text-decoration-none text-solar-orange">Privacy Policy</a>
+                            <span class="mx-2">|</span>
+                            <a href="#" class="text-decoration-none text-solar-orange">Terms of Service</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <a href="#top" class="floating-btn" title="Back to top" style="display: none;">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    {% block extra_js %}{% endblock %}
+    
+    <!-- Custom JavaScript -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/calculator.js') }}"></script>
+    
+    <!-- Initialize AOS -->
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true,
+            mirror: false
+        });
+    </script>
+</body>
+</html>

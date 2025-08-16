@@ -1,0 +1,560 @@
+{% extends "base.html" %}
+
+{% block title %}Contact Solar Solutions Dubai - Get Free Solar Consultation{% endblock %}
+{% block description %}Contact Solar Solutions Dubai for free consultation, project quotes, and expert advice. Multi-step form with appointment scheduling and file uploads.{% endblock %}
+
+{% block content %}
+<!-- Contact Hero Section -->
+<section class="hero-section hero-background">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-8 mx-auto text-center">
+                <div class="hero-content fade-in">
+                    <h1 class="display-4 fw-bold mb-4">
+                        Get in <span class="text-solar-orange">Touch</span> Today
+                    </h1>
+                    <p class="lead mb-4 text-muted">
+                        Ready to start your solar journey? Our experts are here to help you design 
+                        the perfect energy solution for your needs. Free consultation included.
+                    </p>
+                    <div class="d-flex flex-wrap justify-content-center gap-3">
+                        <a href="tel:+971501234567" class="neumorphic-btn neumorphic-btn-primary">
+                            <i class="fas fa-phone me-2"></i>Call Now: +971 50 123 4567
+                        </a>
+                        <a href="mailto:info@solarsolutions.ae" class="neumorphic-btn neumorphic-btn-secondary">
+                            <i class="fas fa-envelope me-2"></i>Email Us
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Information -->
+<section class="section-padding">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4 mb-4">
+                <div class="neumorphic-card text-center h-100" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon mx-auto mb-3">
+                        <i class="fas fa-map-marker-alt text-solar-orange"></i>
+                    </div>
+                    <h5 class="mb-3">Visit Our Office</h5>
+                    <p class="text-muted mb-3">
+                        Solar Solutions Dubai<br>
+                        Business Bay Tower, Level 15<br>
+                        Dubai, United Arab Emirates
+                    </p>
+                    <p class="small text-muted">
+                        <i class="fas fa-clock me-2"></i>
+                        Sunday - Thursday: 8:00 AM - 6:00 PM<br>
+                        Friday: 8:00 AM - 12:00 PM<br>
+                        Saturday: Closed
+                    </p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="neumorphic-card text-center h-100" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon mx-auto mb-3">
+                        <i class="fas fa-phone text-energy-blue"></i>
+                    </div>
+                    <h5 class="mb-3">Call Us</h5>
+                    <p class="text-muted mb-3">
+                        <strong>Main Office:</strong><br>
+                        <a href="tel:+971501234567" class="text-decoration-none">+971 50 123 4567</a><br>
+                        <strong>Emergency Support:</strong><br>
+                        <a href="tel:+971501234568" class="text-decoration-none">+971 50 123 4568</a>
+                    </p>
+                    <p class="small text-muted">
+                        <i class="fas fa-headset me-2"></i>
+                        24/7 Emergency Support Available<br>
+                        Average response time: 2 hours
+                    </p>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="neumorphic-card text-center h-100" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon mx-auto mb-3">
+                        <i class="fas fa-envelope text-sustainable-green"></i>
+                    </div>
+                    <h5 class="mb-3">Email Us</h5>
+                    <p class="text-muted mb-3">
+                        <strong>General Inquiries:</strong><br>
+                        <a href="mailto:info@solarsolutions.ae" class="text-decoration-none">info@solarsolutions.ae</a><br>
+                        <strong>Training Programs:</strong><br>
+                        <a href="mailto:training@solarsolutions.ae" class="text-decoration-none">training@solarsolutions.ae</a>
+                    </p>
+                    <p class="small text-muted">
+                        <i class="fas fa-reply me-2"></i>
+                        Response within 24 hours<br>
+                        Arabic and English support
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Interactive Map -->
+<section class="section-padding bg-light">
+    <div class="container">
+        <div class="text-center mb-5 fade-in">
+            <h2 class="display-5 fw-bold mb-3">Find Our Location</h2>
+            <p class="lead text-muted">Visit our Dubai office for in-person consultations</p>
+        </div>
+        
+        <div class="row">
+            <div class="col-12">
+                <div class="map-container">
+                    <div id="contact-map" style="height: 400px; background: linear-gradient(135deg, #FF9A00, #0078D4); border-radius: 20px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.2rem;">
+                        <div class="text-center">
+                            <i class="fas fa-map-marked-alt fa-3x mb-3"></i>
+                            <br>Interactive Map
+                            <br><small>Business Bay Tower, Level 15, Dubai</small>
+                            <br><small>Click for directions</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Multi-Step Contact Form -->
+<section class="section-padding">
+    <div class="container">
+        <div class="text-center mb-5 fade-in">
+            <h2 class="display-5 fw-bold mb-3">Send Us a Message</h2>
+            <p class="lead text-muted">Fill out our comprehensive form for personalized assistance</p>
+        </div>
+        
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="neumorphic-card">
+                    <!-- Step Indicator -->
+                    <div class="step-indicator mb-4">
+                        <div class="step-circle active">
+                            <span>1</span>
+                        </div>
+                        <div class="step-circle">
+                            <span>2</span>
+                        </div>
+                        <div class="step-circle">
+                            <span>3</span>
+                        </div>
+                        <div class="step-circle">
+                            <span>4</span>
+                        </div>
+                    </div>
+                    
+                    <form id="contact-form" method="POST">
+                        {{ form.hidden_tag() }}
+                        
+                        <!-- Step 1: Contact Information -->
+                        <div class="form-step active">
+                            <h4 class="text-center mb-4">
+                                <i class="fas fa-user text-solar-orange me-2"></i>
+                                Contact Information
+                            </h4>
+                            
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">{{ form.name.label.text }} *</label>
+                                    {{ form.name(class="neumorphic-input") }}
+                                    {% if form.name.errors %}
+                                        <div class="text-danger small mt-1">
+                                            {% for error in form.name.errors %}
+                                                <div>{{ error }}</div>
+                                            {% endfor %}
+                                        </div>
+                                    {% endif %}
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">{{ form.email.label.text }} *</label>
+                                    {{ form.email(class="neumorphic-input") }}
+                                    {% if form.email.errors %}
+                                        <div class="text-danger small mt-1">
+                                            {% for error in form.email.errors %}
+                                                <div>{{ error }}</div>
+                                            {% endfor %}
+                                        </div>
+                                    {% endif %}
+                                </div>
+                                <div class="col-12 mb-3">
+                                    <label class="form-label">{{ form.phone.label.text }}</label>
+                                    {{ form.phone(class="neumorphic-input", placeholder="+971 50 123 4567") }}
+                                </div>
+                            </div>
+                            
+                            <div class="text-end">
+                                <button type="button" class="neumorphic-btn neumorphic-btn-primary next-step">
+                                    Next <i class="fas fa-arrow-right ms-2"></i>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <!-- Step 2: Inquiry Type -->
+                        <div class="form-step">
+                            <h4 class="text-center mb-4">
+                                <i class="fas fa-question-circle text-energy-blue me-2"></i>
+                                What can we help you with?
+                            </h4>
+                            
+                            <div class="mb-4">
+                                <label class="form-label">{{ form.inquiry_type.label.text }} *</label>
+                                {{ form.inquiry_type(class="neumorphic-select") }}
+                                {% if form.inquiry_type.errors %}
+                                    <div class="text-danger small mt-1">
+                                        {% for error in form.inquiry_type.errors %}
+                                            <div>{{ error }}</div>
+                                        {% endfor %}
+                                    </div>
+                                {% endif %}
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="form-label">{{ form.message.label.text }}</label>
+                                {{ form.message(class="neumorphic-textarea", placeholder="Tell us more about your project or requirements...") }}
+                            </div>
+                            
+                            <div class="d-flex justify-content-between">
+                                <button type="button" class="neumorphic-btn prev-step">
+                                    <i class="fas fa-arrow-left me-2"></i>Previous
+                                </button>
+                                <button type="button" class="neumorphic-btn neumorphic-btn-primary next-step">
+                                    Next <i class="fas fa-arrow-right ms-2"></i>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <!-- Step 3: Project Details -->
+                        <div class="form-step">
+                            <h4 class="text-center mb-4">
+                                <i class="fas fa-clipboard-list text-sustainable-green me-2"></i>
+                                Project Details
+                            </h4>
+                            
+                            <div class="mb-4">
+                                <label class="form-label">{{ form.project_details.label.text }}</label>
+                                {{ form.project_details(class="neumorphic-textarea", placeholder="Property size, energy requirements, timeline, budget range, etc.") }}
+                            </div>
+                            
+                            <!-- File Upload Section -->
+                            <div class="mb-4">
+                                <label class="form-label">Upload Documents (Optional)</label>
+                                <div class="neumorphic-card-pressed" style="padding: 2rem; text-align: center; border: 2px dashed #D1D9E6;">
+                                    <div class="service-icon mx-auto mb-3" style="width: 60px; height: 60px;">
+                                        <i class="fas fa-cloud-upload-alt"></i>
+                                    </div>
+                                    <p class="mb-2">Drag & drop files here or click to browse</p>
+                                    <p class="small text-muted mb-3">
+                                        Supported formats: PDF, JPG, PNG, DWG (Max 10MB each)
+                                    </p>
+                                    <input type="file" id="file-upload" class="d-none" multiple accept=".pdf,.jpg,.jpeg,.png,.dwg">
+                                    <button type="button" class="neumorphic-btn" onclick="document.getElementById('file-upload').click()">
+                                        <i class="fas fa-folder-open me-2"></i>Choose Files
+                                    </button>
+                                    <div id="file-list" class="mt-3"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex justify-content-between">
+                                <button type="button" class="neumorphic-btn prev-step">
+                                    <i class="fas fa-arrow-left me-2"></i>Previous
+                                </button>
+                                <button type="button" class="neumorphic-btn neumorphic-btn-primary next-step">
+                                    Next <i class="fas fa-arrow-right ms-2"></i>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <!-- Step 4: Preferred Contact & Submit -->
+                        <div class="form-step">
+                            <h4 class="text-center mb-4">
+                                <i class="fas fa-calendar-check text-gold me-2"></i>
+                                How would you like to be contacted?
+                            </h4>
+                            
+                            <div class="mb-4">
+                                <label class="form-label">{{ form.preferred_contact.label.text }} *</label>
+                                {{ form.preferred_contact(class="neumorphic-select") }}
+                                {% if form.preferred_contact.errors %}
+                                    <div class="text-danger small mt-1">
+                                        {% for error in form.preferred_contact.errors %}
+                                            <div>{{ error }}</div>
+                                        {% endfor %}
+                                    </div>
+                                {% endif %}
+                            </div>
+                            
+                            <!-- Appointment Scheduling -->
+                            <div class="neumorphic-card-pressed mb-4">
+                                <h6 class="text-energy-blue mb-3">
+                                    <i class="fas fa-calendar-alt me-2"></i>
+                                    Schedule a Consultation (Optional)
+                                </h6>
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label">Preferred Date</label>
+                                        <input type="date" class="neumorphic-input" id="preferred-date" min="{{ moment().format('YYYY-MM-DD') if moment else '2025-01-01' }}">
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label">Preferred Time</label>
+                                        <select class="neumorphic-select" id="preferred-time">
+                                            <option value="">Select time</option>
+                                            <option value="09:00">9:00 AM</option>
+                                            <option value="10:00">10:00 AM</option>
+                                            <option value="11:00">11:00 AM</option>
+                                            <option value="14:00">2:00 PM</option>
+                                            <option value="15:00">3:00 PM</option>
+                                            <option value="16:00">4:00 PM</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="small text-muted">
+                                    <i class="fas fa-info-circle me-2"></i>
+                                    Our team will confirm the appointment via your preferred contact method
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex justify-content-between">
+                                <button type="button" class="neumorphic-btn prev-step">
+                                    <i class="fas fa-arrow-left me-2"></i>Previous
+                                </button>
+                                <button type="submit" class="neumorphic-btn neumorphic-btn-primary">
+                                    <i class="fas fa-paper-plane me-2"></i>Send Message
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="section-padding bg-light">
+    <div class="container">
+        <div class="text-center mb-5 fade-in">
+            <h2 class="display-5 fw-bold mb-3">Frequently Asked Questions</h2>
+            <p class="lead text-muted">Quick answers to common questions</p>
+        </div>
+        
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="accordion" id="faqAccordion">
+                    <div class="neumorphic-card mb-3">
+                        <h5 class="mb-0">
+                            <button class="btn btn-link w-100 text-start text-decoration-none fw-bold collapsed" 
+                                    type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                <i class="fas fa-solar-panel text-solar-orange me-2"></i>
+                                How long does a typical solar installation take?
+                                <i class="fas fa-chevron-down float-end mt-1"></i>
+                            </button>
+                        </h5>
+                        <div id="faq1" class="collapse" data-bs-parent="#faqAccordion">
+                            <div class="card-body pt-0">
+                                <p class="text-muted">
+                                    Residential installations typically take 1-2 days, while commercial projects 
+                                    range from 1-2 weeks depending on size and complexity. We provide detailed 
+                                    timelines during the consultation phase.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="neumorphic-card mb-3">
+                        <h5 class="mb-0">
+                            <button class="btn btn-link w-100 text-start text-decoration-none fw-bold collapsed" 
+                                    type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                <i class="fas fa-money-bill-wave text-sustainable-green me-2"></i>
+                                What financing options are available?
+                                <i class="fas fa-chevron-down float-end mt-1"></i>
+                            </button>
+                        </h5>
+                        <div id="faq2" class="collapse" data-bs-parent="#faqAccordion">
+                            <div class="card-body pt-0">
+                                <p class="text-muted">
+                                    We offer various financing solutions including solar loans, leasing options, 
+                                    and power purchase agreements (PPAs). Our team will help you find the best 
+                                    option based on your budget and requirements.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="neumorphic-card mb-3">
+                        <h5 class="mb-0">
+                            <button class="btn btn-link w-100 text-start text-decoration-none fw-bold collapsed" 
+                                    type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                <i class="fas fa-shield-alt text-energy-blue me-2"></i>
+                                What warranty do you provide?
+                                <i class="fas fa-chevron-down float-end mt-1"></i>
+                            </button>
+                        </h5>
+                        <div id="faq3" class="collapse" data-bs-parent="#faqAccordion">
+                            <div class="card-body pt-0">
+                                <p class="text-muted">
+                                    We provide a comprehensive 25-year warranty on solar panels, 10-year warranty 
+                                    on inverters, and 5-year warranty on installation workmanship. Extended warranty 
+                                    options are also available.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="neumorphic-card mb-3">
+                        <h5 class="mb-0">
+                            <button class="btn btn-link w-100 text-start text-decoration-none fw-bold collapsed" 
+                                    type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                <i class="fas fa-tools text-gold me-2"></i>
+                                Do you provide maintenance services?
+                                <i class="fas fa-chevron-down float-end mt-1"></i>
+                            </button>
+                        </h5>
+                        <div id="faq4" class="collapse" data-bs-parent="#faqAccordion">
+                            <div class="card-body pt-0">
+                                <p class="text-muted">
+                                    Yes, we offer comprehensive maintenance packages including regular cleaning, 
+                                    performance monitoring, and preventive maintenance. We also provide 24/7 
+                                    emergency support for critical issues.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Live Chat Option -->
+<div class="floating-btn" id="chat-button" style="bottom: 100px; background: linear-gradient(135deg, var(--energy-blue), var(--solar-orange));">
+    <i class="fas fa-comments" style="color: white;"></i>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+// File upload handling
+document.addEventListener('DOMContentLoaded', function() {
+    const fileInput = document.getElementById('file-upload');
+    const fileList = document.getElementById('file-list');
+    
+    if (fileInput) {
+        fileInput.addEventListener('change', function(e) {
+            const files = Array.from(e.target.files);
+            fileList.innerHTML = '';
+            
+            files.forEach(file => {
+                const fileItem = document.createElement('div');
+                fileItem.className = 'neumorphic-card-pressed small mt-2 p-2 d-flex justify-content-between align-items-center';
+                fileItem.innerHTML = `
+                    <span><i class="fas fa-file me-2"></i>${file.name}</span>
+                    <span class="text-muted">${(file.size / 1024 / 1024).toFixed(2)} MB</span>
+                `;
+                fileList.appendChild(fileItem);
+            });
+        });
+    }
+    
+    // Chat button functionality
+    const chatButton = document.getElementById('chat-button');
+    if (chatButton) {
+        chatButton.addEventListener('click', function() {
+            // In a real implementation, this would open a chat widget
+            showAlert('Live chat feature will be available soon! Please use the contact form or call us directly.', 'info');
+        });
+    }
+    
+    // Pre-fill form based on stored data
+    const selectedService = localStorage.getItem('selectedService');
+    const calculationData = localStorage.getItem('calculationData');
+    const corporatePackage = localStorage.getItem('corporatePackage');
+    const enrollmentData = localStorage.getItem('enrollmentData');
+    
+    if (selectedService) {
+        const inquirySelect = document.querySelector('select[name="inquiry_type"]');
+        if (inquirySelect) {
+            // Map service types to inquiry types
+            const serviceMapping = {
+                'residential_solar': 'solar_installation',
+                'commercial_solar': 'solar_installation',
+                'electrical_maintenance': 'electrical_services',
+                'energy_storage': 'solar_installation',
+                'smart_home': 'electrical_services',
+                'ev_charging': 'electrical_services'
+            };
+            
+            const mappedType = serviceMapping[selectedService] || 'solar_installation';
+            inquirySelect.value = mappedType;
+        }
+        
+        // Clear the stored data
+        localStorage.removeItem('selectedService');
+    }
+    
+    if (calculationData) {
+        const data = JSON.parse(calculationData);
+        const projectDetails = document.querySelector('textarea[name="project_details"]');
+        if (projectDetails) {
+            projectDetails.value = `Property Size: ${data.propertySize} sqm\n` +
+                                 `Monthly Bill: ${data.monthlyBill} AED\n` +
+                                 `Property Type: ${data.propertyType}\n` +
+                                 `Roof Orientation: ${data.roofOrientation}`;
+        }
+        localStorage.removeItem('calculationData');
+    }
+    
+    if (corporatePackage) {
+        const inquirySelect = document.querySelector('select[name="inquiry_type"]');
+        const messageTextarea = document.querySelector('textarea[name="message"]');
+        
+        if (inquirySelect) {
+            inquirySelect.value = 'corporate_training';
+        }
+        
+        if (messageTextarea) {
+            messageTextarea.value = `I am interested in the ${corporatePackage} corporate training package. Please provide more details about pricing and scheduling.`;
+        }
+        
+        localStorage.removeItem('corporatePackage');
+    }
+    
+    if (enrollmentData) {
+        const data = JSON.parse(enrollmentData);
+        const inquirySelect = document.querySelector('select[name="inquiry_type"]');
+        const messageTextarea = document.querySelector('textarea[name="message"]');
+        
+        if (inquirySelect) {
+            inquirySelect.value = 'corporate_training';
+        }
+        
+        if (messageTextarea) {
+            messageTextarea.value = `I would like to enroll in the training program (ID: ${data.id}). Please provide enrollment details and schedule information.`;
+        }
+        
+        localStorage.removeItem('enrollmentData');
+    }
+});
+
+// Map initialization placeholder
+function initializeContactMap() {
+    // This would initialize a real map in production
+    const mapElement = document.getElementById('contact-map');
+    if (mapElement) {
+        mapElement.addEventListener('click', function() {
+            // Open Google Maps in a new tab
+            window.open('https://maps.google.com/maps?q=Business+Bay+Tower,Dubai', '_blank');
+        });
+    }
+}
+
+// Initialize map when page loads
+document.addEventListener('DOMContentLoaded', initializeContactMap);
+</script>
+{% endblock %}

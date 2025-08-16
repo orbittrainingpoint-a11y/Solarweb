@@ -1,0 +1,642 @@
+{% extends "base.html" %}
+
+{% block title %}Solar Products Store Dubai - Premium Solar Equipment{% endblock %}
+{% block description %}Browse our comprehensive solar products catalog. Premium solar panels, inverters, batteries, and accessories from leading manufacturers with expert consultation.{% endblock %}
+
+{% block content %}
+<!-- Store Hero Section -->
+<section class="hero-section hero-background">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-8 mx-auto text-center">
+                <div class="hero-content fade-in">
+                    <h1 class="display-4 fw-bold mb-4">
+                        Premium <span class="text-solar-orange">Solar Products</span> Store
+                    </h1>
+                    <p class="lead mb-4 text-muted">
+                        Browse our comprehensive catalog of solar panels, inverters, batteries, and accessories 
+                        from world-leading manufacturers. Expert consultation and installation services included.
+                    </p>
+                    <div class="d-flex flex-wrap justify-content-center gap-3">
+                        <a href="#product-categories" class="neumorphic-btn neumorphic-btn-primary">
+                            <i class="fas fa-th-large me-2"></i>Browse Products
+                        </a>
+                        <a href="#project-builder" class="neumorphic-btn neumorphic-btn-secondary">
+                            <i class="fas fa-tools me-2"></i>System Builder
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Product Categories -->
+<section class="section-padding" id="product-categories">
+    <div class="container">
+        <div class="text-center mb-5 fade-in">
+            <h2 class="display-5 fw-bold mb-3">Product Categories</h2>
+            <p class="lead text-muted">Professional-grade solar components and accessories</p>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div class="text-center mb-5">
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <button class="neumorphic-btn active" data-category="all">
+                    <i class="fas fa-th me-2"></i>All Products
+                </button>
+                <button class="neumorphic-btn" data-category="panels">
+                    <i class="fas fa-solar-panel me-2"></i>Solar Panels
+                </button>
+                <button class="neumorphic-btn" data-category="inverters">
+                    <i class="fas fa-microchip me-2"></i>Inverters
+                </button>
+                <button class="neumorphic-btn" data-category="batteries">
+                    <i class="fas fa-battery-full me-2"></i>Batteries
+                </button>
+                <button class="neumorphic-btn" data-category="monitoring">
+                    <i class="fas fa-chart-line me-2"></i>Monitoring
+                </button>
+                <button class="neumorphic-btn" data-category="accessories">
+                    <i class="fas fa-tools me-2"></i>Accessories
+                </button>
+            </div>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="product-grid" id="products-grid">
+            {% if products %}
+                {% for category_name, category_products in products.items() %}
+                    {% for product in category_products %}
+                        <div class="product-card" data-category="{{ category_name }}" data-aos="fade-up" data-aos-delay="{{ loop.index0 * 100 }}">
+                            <div class="product-image">
+                                <img src="{{ product.image }}" alt="{{ product.name }}" class="img-fluid rounded">
+                                {% if product.featured %}
+                                    <div class="position-absolute top-0 end-0 m-3">
+                                        <span class="badge bg-warning text-dark">Featured</span>
+                                    </div>
+                                {% endif %}
+                            </div>
+                            
+                            <div class="p-3">
+                                <h5 class="mb-2">{{ product.name }}</h5>
+                                <p class="text-muted small mb-3">{{ product.brand }} | Model: {{ product.model }}</p>
+                                
+                                <div class="product-specs mb-3">
+                                    {% for spec_name, spec_value in product.specifications.items() %}
+                                        <div class="spec-item">
+                                            <span class="small text-muted">{{ spec_name }}:</span>
+                                            <span class="small fw-bold">{{ spec_value }}</span>
+                                        </div>
+                                    {% endfor %}
+                                </div>
+                                
+                                {% if product.price %}
+                                    <div class="d-flex justify-content-between align-items-center mb-3">
+                                        <div>
+                                            <span class="h6 text-solar-orange mb-0">AED {{ product.price }}</span>
+                                            {% if product.original_price %}
+                                                <small class="text-muted text-decoration-line-through ms-2">AED {{ product.original_price }}</small>
+                                            {% endif %}
+                                        </div>
+                                        {% if product.stock_status == 'in_stock' %}
+                                            <span class="badge bg-success">In Stock</span>
+                                        {% elif product.stock_status == 'low_stock' %}
+                                            <span class="badge bg-warning text-dark">Low Stock</span>
+                                        {% else %}
+                                            <span class="badge bg-secondary">Out of Stock</span>
+                                        {% endif %}
+                                    </div>
+                                {% endif %}
+                                
+                                <div class="d-flex gap-2">
+                                    <button class="neumorphic-btn flex-fill" onclick="viewProductDetails('{{ product.id }}')">
+                                        <i class="fas fa-eye me-2"></i>View Details
+                                    </button>
+                                    <button class="neumorphic-btn neumorphic-btn-primary" onclick="requestProductQuote('{{ product.id }}')">
+                                        <i class="fas fa-quote-left me-2"></i>Quote
+                                    </button>
+                                    <button class="neumorphic-btn compare-product" data-product-id="{{ product.id }}" data-product-name="{{ product.name }}">
+                                        <i class="fas fa-balance-scale"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    {% endfor %}
+                {% endfor %}
+            {% else %}
+                <!-- Default products display when no data is loaded -->
+                <div class="col-12">
+                    <div class="neumorphic-card text-center">
+                        <div class="service-icon mx-auto mb-3">
+                            <i class="fas fa-box-open text-muted"></i>
+                        </div>
+                        <h5 class="text-muted mb-3">Product Catalog Loading</h5>
+                        <p class="text-muted">
+                            Our comprehensive product catalog is being updated. 
+                            Please contact us directly for product information and quotes.
+                        </p>
+                        <a href="{{ url_for('contact') }}" class="neumorphic-btn neumorphic-btn-primary">
+                            <i class="fas fa-phone me-2"></i>Contact Sales Team
+                        </a>
+                    </div>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+</section>
+
+<!-- Product Comparison Tool -->
+<section class="section-padding bg-light" id="comparison-table" style="display: none;">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h3 class="mb-3">
+                <i class="fas fa-balance-scale text-energy-blue me-2"></i>
+                Product Comparison
+            </h3>
+            <p class="text-muted">Compare specifications and features side by side</p>
+        </div>
+        
+        <div class="neumorphic-card">
+            <div class="table-responsive">
+                <table class="table table-borderless" id="comparison-table-content">
+                    <!-- Comparison content will be populated by JavaScript -->
+                </table>
+            </div>
+            <div class="text-center">
+                <button class="neumorphic-btn" onclick="clearComparison()">
+                    <i class="fas fa-times me-2"></i>Clear Comparison
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- System Builder Tool -->
+<section class="section-padding" id="project-builder">
+    <div class="container">
+        <div class="text-center mb-5 fade-in">
+            <h2 class="display-5 fw-bold mb-3">Solar System Builder</h2>
+            <p class="lead text-muted">Design your custom solar system with our interactive tool</p>
+        </div>
+        
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="neumorphic-card">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <h4 class="text-solar-orange mb-4">
+                                <i class="fas fa-cogs me-2"></i>System Configuration
+                            </h4>
+                            
+                            <div class="mb-4">
+                                <label class="form-label">System Type</label>
+                                <select id="system-type" class="neumorphic-select">
+                                    <option value="grid-tie">Grid-Tie System</option>
+                                    <option value="off-grid">Off-Grid System</option>
+                                    <option value="hybrid">Hybrid System</option>
+                                </select>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="form-label">Required Power (kW)</label>
+                                <input type="number" id="required-power" class="neumorphic-input" placeholder="e.g., 5" min="1" max="100">
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="form-label">Location</label>
+                                <select id="location" class="neumorphic-select">
+                                    <option value="dubai">Dubai</option>
+                                    <option value="abu-dhabi">Abu Dhabi</option>
+                                    <option value="sharjah">Sharjah</option>
+                                    <option value="ajman">Ajman</option>
+                                    <option value="rak">Ras Al Khaimah</option>
+                                    <option value="fujairah">Fujairah</option>
+                                    <option value="uaq">Umm Al Quwain</option>
+                                </select>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="form-label">Budget Range (AED)</label>
+                                <select id="budget-range" class="neumorphic-select">
+                                    <option value="">Select range</option>
+                                    <option value="15000-30000">15,000 - 30,000</option>
+                                    <option value="30000-50000">30,000 - 50,000</option>
+                                    <option value="50000-100000">50,000 - 100,000</option>
+                                    <option value="100000+">100,000+</option>
+                                </select>
+                            </div>
+                            
+                            <button class="neumorphic-btn neumorphic-btn-primary w-100" onclick="buildSystem()">
+                                <i class="fas fa-magic me-2"></i>Build My System
+                            </button>
+                        </div>
+                        
+                        <div class="col-lg-6">
+                            <h4 class="text-energy-blue mb-4">
+                                <i class="fas fa-shopping-cart me-2"></i>System Components
+                            </h4>
+                            
+                            <div id="system-components" class="neumorphic-card-pressed" style="min-height: 300px;">
+                                <div class="text-center text-muted" style="margin-top: 100px;">
+                                    <i class="fas fa-tools fa-3x mb-3"></i>
+                                    <p>Configure your system to see recommended components</p>
+                                </div>
+                            </div>
+                            
+                            <div id="system-summary" class="mt-4" style="display: none;">
+                                <h6 class="text-sustainable-green mb-3">
+                                    <i class="fas fa-calculator me-2"></i>System Summary
+                                </h6>
+                                <div id="summary-content"></div>
+                                <button class="neumorphic-btn neumorphic-btn-secondary w-100 mt-3" onclick="requestSystemQuote()">
+                                    <i class="fas fa-file-invoice me-2"></i>Get Detailed Quote
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Financing Calculator -->
+<section class="section-padding bg-light">
+    <div class="container">
+        <div class="text-center mb-5 fade-in">
+            <h2 class="display-5 fw-bold mb-3">Financing Options Calculator</h2>
+            <p class="lead text-muted">Explore flexible payment solutions for your solar investment</p>
+        </div>
+        
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="neumorphic-card">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h5 class="text-gold mb-4">
+                                <i class="fas fa-credit-card me-2"></i>Financing Details
+                            </h5>
+                            
+                            <div class="mb-3">
+                                <label class="form-label">System Cost (AED)</label>
+                                <input type="number" id="system-cost" class="neumorphic-input" placeholder="50000" min="10000">
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label class="form-label">Down Payment (AED)</label>
+                                <input type="number" id="down-payment" class="neumorphic-input" placeholder="10000" min="0">
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label class="form-label">Loan Term (Years)</label>
+                                <select id="loan-term" class="neumorphic-select">
+                                    <option value="3">3 Years</option>
+                                    <option value="5">5 Years</option>
+                                    <option value="7">7 Years</option>
+                                    <option value="10">10 Years</option>
+                                </select>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label class="form-label">Interest Rate (%)</label>
+                                <input type="number" id="interest-rate" class="neumorphic-input" placeholder="3.5" min="1" max="15" step="0.1">
+                            </div>
+                            
+                            <button class="neumorphic-btn neumorphic-btn-primary w-100" onclick="calculateFinancing()">
+                                <i class="fas fa-calculator me-2"></i>Calculate Payment
+                            </button>
+                        </div>
+                        
+                        <div class="col-md-6">
+                            <h5 class="text-energy-blue mb-4">
+                                <i class="fas fa-chart-pie me-2"></i>Payment Breakdown
+                            </h5>
+                            
+                            <div id="financing-results" style="display: none;">
+                                <div class="calculator-result-item mb-3">
+                                    <div class="calculator-result-value" id="monthly-payment">0</div>
+                                    <div class="calculator-result-label">Monthly Payment (AED)</div>
+                                </div>
+                                
+                                <div class="calculator-result-item mb-3">
+                                    <div class="calculator-result-value" id="total-interest">0</div>
+                                    <div class="calculator-result-label">Total Interest (AED)</div>
+                                </div>
+                                
+                                <div class="calculator-result-item mb-3">
+                                    <div class="calculator-result-value" id="total-payment">0</div>
+                                    <div class="calculator-result-label">Total Payment (AED)</div>
+                                </div>
+                                
+                                <div class="neumorphic-card-pressed">
+                                    <h6 class="mb-3">Financing Options</h6>
+                                    <ul class="list-unstyled mb-0">
+                                        <li class="mb-2">
+                                            <i class="fas fa-check text-sustainable-green me-2"></i>
+                                            Zero down payment options available
+                                        </li>
+                                        <li class="mb-2">
+                                            <i class="fas fa-check text-sustainable-green me-2"></i>
+                                            Competitive interest rates from 2.9%
+                                        </li>
+                                        <li class="mb-2">
+                                            <i class="fas fa-check text-sustainable-green me-2"></i>
+                                            Flexible terms up to 10 years
+                                        </li>
+                                        <li class="mb-2">
+                                            <i class="fas fa-check text-sustainable-green me-2"></i>
+                                            Quick approval process
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div id="financing-placeholder" class="text-center text-muted" style="margin-top: 100px;">
+                                <i class="fas fa-money-check-alt fa-3x mb-3"></i>
+                                <p>Enter your details to calculate financing options</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Featured Promotions -->
+<section class="section-padding">
+    <div class="container">
+        <div class="text-center mb-5 fade-in">
+            <h2 class="display-5 fw-bold mb-3">Special Promotions</h2>
+            <p class="lead text-muted">Limited time offers on premium solar products</p>
+        </div>
+        
+        <div class="row">
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="neumorphic-card text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon mx-auto mb-3">
+                        <i class="fas fa-percentage text-solar-orange"></i>
+                    </div>
+                    <h5 class="mb-3">15% Off Solar Panels</h5>
+                    <p class="text-muted mb-3">
+                        Premium monocrystalline panels from leading manufacturers. 
+                        Valid for orders placed before end of month.
+                    </p>
+                    <div class="mb-3">
+                        <span class="badge bg-warning text-dark">Limited Time</span>
+                    </div>
+                    <button class="neumorphic-btn neumorphic-btn-primary">
+                        <i class="fas fa-tag me-2"></i>Learn More
+                    </button>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="neumorphic-card text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon mx-auto mb-3">
+                        <i class="fas fa-gift text-energy-blue"></i>
+                    </div>
+                    <h5 class="mb-3">Free Installation Package</h5>
+                    <p class="text-muted mb-3">
+                        Free professional installation with purchase of complete system 
+                        above AED 50,000. Includes permits and commissioning.
+                    </p>
+                    <div class="mb-3">
+                        <span class="badge bg-success">Best Value</span>
+                    </div>
+                    <button class="neumorphic-btn neumorphic-btn-secondary">
+                        <i class="fas fa-tools me-2"></i>Get Quote
+                    </button>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="neumorphic-card text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon mx-auto mb-3">
+                        <i class="fas fa-handshake text-sustainable-green"></i>
+                    </div>
+                    <h5 class="mb-3">Extended Warranty</h5>
+                    <p class="text-muted mb-3">
+                        Upgrade to 30-year warranty on all solar panels 
+                        at no additional cost for residential installations.
+                    </p>
+                    <div class="mb-3">
+                        <span class="badge bg-info">Peace of Mind</span>
+                    </div>
+                    <button class="neumorphic-btn neumorphic-btn-primary">
+                        <i class="fas fa-shield-alt me-2"></i>Details
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+// Store functionality
+document.addEventListener('DOMContentLoaded', function() {
+    initializeProductFiltering();
+    initializeProductComparison();
+});
+
+// Product filtering
+function initializeProductFiltering() {
+    const categoryButtons = document.querySelectorAll('[data-category]');
+    const productCards = document.querySelectorAll('.product-card');
+    
+    categoryButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            const category = button.getAttribute('data-category');
+            
+            // Update active button
+            categoryButtons.forEach(btn => btn.classList.remove('active'));
+            button.classList.add('active');
+            
+            // Filter products
+            productCards.forEach(card => {
+                const cardCategory = card.getAttribute('data-category');
+                if (category === 'all' || cardCategory === category) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+    });
+}
+
+// Product comparison functionality
+function initializeProductComparison() {
+    window.comparedProducts = [];
+    
+    const compareButtons = document.querySelectorAll('.compare-product');
+    compareButtons.forEach(btn => {
+        btn.addEventListener('click', function() {
+            const productId = this.getAttribute('data-product-id');
+            const productName = this.getAttribute('data-product-name');
+            
+            if (comparedProducts.find(p => p.id === productId)) {
+                // Remove from comparison
+                comparedProducts = comparedProducts.filter(p => p.id !== productId);
+                this.classList.remove('active');
+            } else if (comparedProducts.length < 3) {
+                // Add to comparison
+                comparedProducts.push({ id: productId, name: productName });
+                this.classList.add('active');
+            } else {
+                showAlert('You can compare up to 3 products at a time.', 'warning');
+            }
+            
+            updateComparisonTable();
+        });
+    });
+}
+
+function updateComparisonTable() {
+    const comparisonSection = document.getElementById('comparison-table');
+    
+    if (comparedProducts.length > 0) {
+        comparisonSection.style.display = 'block';
+        // Update comparison table content
+        // In a real implementation, this would fetch product details and populate the table
+    } else {
+        comparisonSection.style.display = 'none';
+    }
+}
+
+function clearComparison() {
+    comparedProducts = [];
+    document.querySelectorAll('.compare-product.active').forEach(btn => {
+        btn.classList.remove('active');
+    });
+    document.getElementById('comparison-table').style.display = 'none';
+}
+
+// Product details modal
+function viewProductDetails(productId) {
+    // In a real implementation, this would show detailed product information
+    showAlert('Product details modal would open here with comprehensive specifications.', 'info');
+}
+
+// Request product quote
+function requestProductQuote(productId) {
+    localStorage.setItem('quotedProduct', productId);
+    window.location.href = '/contact';
+}
+
+// System builder
+function buildSystem() {
+    const systemType = document.getElementById('system-type').value;
+    const requiredPower = document.getElementById('required-power').value;
+    const location = document.getElementById('location').value;
+    const budgetRange = document.getElementById('budget-range').value;
+    
+    if (!requiredPower) {
+        showAlert('Please enter the required power for your system.', 'error');
+        return;
+    }
+    
+    // Simulate system building
+    const componentsContainer = document.getElementById('system-components');
+    const summaryContainer = document.getElementById('system-summary');
+    
+    componentsContainer.innerHTML = `
+        <h6 class="mb-3">Recommended Components</h6>
+        <div class="mb-2">
+            <i class="fas fa-solar-panel text-solar-orange me-2"></i>
+            <strong>Solar Panels:</strong> ${Math.ceil(requiredPower * 3.5)} x 320W Monocrystalline
+        </div>
+        <div class="mb-2">
+            <i class="fas fa-microchip text-energy-blue me-2"></i>
+            <strong>Inverter:</strong> ${requiredPower}kW String Inverter
+        </div>
+        ${systemType !== 'grid-tie' ? `
+        <div class="mb-2">
+            <i class="fas fa-battery-full text-sustainable-green me-2"></i>
+            <strong>Batteries:</strong> ${Math.ceil(requiredPower * 2)} x 5kWh Lithium
+        </div>
+        ` : ''}
+        <div class="mb-2">
+            <i class="fas fa-chart-line text-gold me-2"></i>
+            <strong>Monitoring:</strong> Smart monitoring system
+        </div>
+        <div class="mb-2">
+            <i class="fas fa-tools text-muted me-2"></i>
+            <strong>Accessories:</strong> Mounting system, cables, protection
+        </div>
+    `;
+    
+    const estimatedCost = requiredPower * (systemType === 'grid-tie' ? 3500 : 5500);
+    
+    document.getElementById('summary-content').innerHTML = `
+        <div class="calculator-result-item mb-2">
+            <div class="calculator-result-value">${requiredPower} kW</div>
+            <div class="calculator-result-label">System Size</div>
+        </div>
+        <div class="calculator-result-item mb-2">
+            <div class="calculator-result-value">${estimatedCost.toLocaleString()}</div>
+            <div class="calculator-result-label">Estimated Cost (AED)</div>
+        </div>
+        <div class="calculator-result-item">
+            <div class="calculator-result-value">${Math.ceil(requiredPower * 1600)} kWh</div>
+            <div class="calculator-result-label">Annual Generation</div>
+        </div>
+    `;
+    
+    summaryContainer.style.display = 'block';
+    
+    // Store system configuration
+    window.systemConfiguration = {
+        type: systemType,
+        power: requiredPower,
+        location: location,
+        budget: budgetRange,
+        estimatedCost: estimatedCost
+    };
+}
+
+function requestSystemQuote() {
+    if (window.systemConfiguration) {
+        localStorage.setItem('systemConfiguration', JSON.stringify(window.systemConfiguration));
+    }
+    window.location.href = '/contact';
+}
+
+// Financing calculator
+function calculateFinancing() {
+    const systemCost = parseFloat(document.getElementById('system-cost').value);
+    const downPayment = parseFloat(document.getElementById('down-payment').value) || 0;
+    const loanTerm = parseFloat(document.getElementById('loan-term').value);
+    const interestRate = parseFloat(document.getElementById('interest-rate').value) / 100 / 12;
+    
+    if (!systemCost || systemCost <= 0) {
+        showAlert('Please enter a valid system cost.', 'error');
+        return;
+    }
+    
+    const loanAmount = systemCost - downPayment;
+    const numPayments = loanTerm * 12;
+    
+    let monthlyPayment = 0;
+    if (interestRate > 0) {
+        monthlyPayment = loanAmount * (interestRate * Math.pow(1 + interestRate, numPayments)) / 
+                        (Math.pow(1 + interestRate, numPayments) - 1);
+    } else {
+        monthlyPayment = loanAmount / numPayments;
+    }
+    
+    const totalPayment = monthlyPayment * numPayments;
+    const totalInterest = totalPayment - loanAmount;
+    
+    document.getElementById('monthly-payment').textContent = monthlyPayment.toFixed(0);
+    document.getElementById('total-interest').textContent = totalInterest.toFixed(0);
+    document.getElementById('total-payment').textContent = (totalPayment + downPayment).toFixed(0);
+    
+    document.getElementById('financing-results').style.display = 'block';
+    document.getElementById('financing-placeholder').style.display = 'none';
+}
+</script>
+{% endblock %}

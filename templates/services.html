@@ -1,0 +1,611 @@
+{% extends "base.html" %}
+
+{% block title %}Solar & Electrical Services Dubai - Premium Installation Solutions{% endblock %}
+{% block description %}Professional solar installation, electrical services, and maintenance solutions in Dubai. Residential and commercial solar systems with expert consultation.{% endblock %}
+
+{% block content %}
+<!-- Services Hero Section -->
+<section class="hero-section hero-background">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-8 mx-auto text-center">
+                <div class="hero-content fade-in">
+                    <h1 class="display-4 fw-bold mb-4">
+                        Comprehensive <span class="text-solar-orange">Solar & Electrical</span> Services
+                    </h1>
+                    <p class="lead mb-4 text-muted">
+                        From residential solar installations to large-scale commercial projects, 
+                        we deliver premium energy solutions across the MENA region.
+                    </p>
+                    <a href="#service-calculator" class="neumorphic-btn neumorphic-btn-primary">
+                        <i class="fas fa-calculator me-2"></i>Calculate Your Savings
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Service Categories -->
+<section class="section-padding">
+    <div class="container">
+        <div class="text-center mb-5 fade-in">
+            <h2 class="display-5 fw-bold mb-3">Our Service Categories</h2>
+            <p class="lead text-muted">Specialized solutions for every energy need</p>
+        </div>
+
+        <!-- Service Filter Buttons -->
+        <div class="text-center mb-5">
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <button class="neumorphic-btn active" data-filter="all">
+                    <i class="fas fa-th me-2"></i>All Services
+                </button>
+                <button class="neumorphic-btn" data-filter="residential">
+                    <i class="fas fa-home me-2"></i>Residential
+                </button>
+                <button class="neumorphic-btn" data-filter="commercial">
+                    <i class="fas fa-building me-2"></i>Commercial
+                </button>
+                <button class="neumorphic-btn" data-filter="industrial">
+                    <i class="fas fa-industry me-2"></i>Industrial
+                </button>
+                <button class="neumorphic-btn" data-filter="maintenance">
+                    <i class="fas fa-tools me-2"></i>Maintenance
+                </button>
+            </div>
+        </div>
+
+        <!-- Service Grid -->
+        <div class="service-grid" id="services-grid">
+            <!-- Residential Solar Solutions -->
+            <div class="service-card" data-category="residential" data-aos="fade-up" data-aos-delay="100">
+                <div class="service-icon">
+                    <i class="fas fa-home"></i>
+                </div>
+                <h4 class="mb-3">Residential Solar Solutions</h4>
+                <p class="text-muted mb-4">
+                    Complete home solar systems designed for maximum efficiency and savings. 
+                    Custom solutions for villas, apartments, and residential complexes.
+                </p>
+                <ul class="list-unstyled mb-4">
+                    <li><i class="fas fa-check text-sustainable-green me-2"></i>Free site assessment</li>
+                    <li><i class="fas fa-check text-sustainable-green me-2"></i>Custom system design</li>
+                    <li><i class="fas fa-check text-sustainable-green me-2"></i>Professional installation</li>
+                    <li><i class="fas fa-check text-sustainable-green me-2"></i>25-year warranty</li>
+                </ul>
+                <div class="row text-center mb-4">
+                    <div class="col-4">
+                        <div class="small text-solar-orange fw-bold">3-5kW</div>
+                        <div class="small text-muted">Typical Size</div>
+                    </div>
+                    <div class="col-4">
+                        <div class="small text-solar-orange fw-bold">20-30%</div>
+                        <div class="small text-muted">Bill Reduction</div>
+                    </div>
+                    <div class="col-4">
+                        <div class="small text-solar-orange fw-bold">5-7 Years</div>
+                        <div class="small text-muted">Payback</div>
+                    </div>
+                </div>
+                <button class="neumorphic-btn neumorphic-btn-primary w-100" onclick="requestServiceQuote('residential_solar')">
+                    <i class="fas fa-clipboard me-2"></i>Request Quote
+                </button>
+            </div>
+
+            <!-- Commercial Solar Installations -->
+            <div class="service-card" data-category="commercial" data-aos="fade-up" data-aos-delay="200">
+                <div class="service-icon">
+                    <i class="fas fa-building"></i>
+                </div>
+                <h4 class="mb-3">Commercial Solar Installations</h4>
+                <p class="text-muted mb-4">
+                    Large-scale solar solutions for offices, retail centers, and commercial facilities. 
+                    Maximize ROI with professional-grade systems.
+                </p>
+                <ul class="list-unstyled mb-4">
+                    <li><i class="fas fa-check text-sustainable-green me-2"></i>Energy audit & analysis</li>
+                    <li><i class="fas fa-check text-sustainable-green me-2"></i>Grid-tie systems</li>
+                    <li><i class="fas fa-check text-sustainable-green me-2"></i>Power purchase agreements</li>
+                    <li><i class="fas fa-check text-sustainable-green me-2"></i>Performance monitoring</li>
+                </ul>
+                <div class="row text-center mb-4">
+                    <div class="col-4">
+                        <div class="small text-energy-blue fw-bold">50-500kW</div>
+                        <div class="small text-muted">Typical Size</div>
+                    </div>
+                    <div class="col-4">
+                        <div class="small text-energy-blue fw-bold">40-60%</div>
+                        <div class="small text-muted">Bill Reduction</div>
+                    </div>
+                    <div class="col-4">
+                        <div class="small text-energy-blue fw-bold">3-5 Years</div>
+                        <div class="small text-muted">Payback</div>
+                    </div>
+                </div>
+                <button class="neumorphic-btn neumorphic-btn-primary w-100" onclick="requestServiceQuote('commercial_solar')">
+                    <i class="fas fa-clipboard me-2"></i>Request Quote
+                </button>
+            </div>
+
+            <!-- Electrical Maintenance & Repair -->
+            <div class="service-card" data-category="maintenance" data-aos="fade-up" data-aos-delay="300">
+                <div class="service-icon">
+                    <i class="fas fa-tools"></i>
+                </div>
+                <h4 class="mb-3">Electrical Maintenance & Repair</h4>
+                <p class="text-muted mb-4">
+                    Comprehensive electrical services including maintenance, repairs, 
+                    upgrades, and emergency support for all types of properties.
+                </p>
+                <ul class="list-unstyled mb-4">
+                    <li><i class="fas fa-check text-sustainable-green me-2"></i>24/7 emergency service</li>
+                    <li><i class="fas fa-check text-sustainable-green me-2"></i>Preventive maintenance</li>
+                    <li><i class="fas fa-check text-sustainable-green me-2"></i>System upgrades</li>
+                    <li><i class="fas fa-check text-sustainable-green me-2"></i>Safety inspections</li>
+                </ul>
+                <div class="row text-center mb-4">
+                    <div class="col-4">
+                        <div class="small text-gold fw-bold">24/7</div>
+                        <div class="small text-muted">Support</div>
+                    </div>
+                    <div class="col-4">
+                        <div class="small text-gold fw-bold">Licensed</div>
+                        <div class="small text-muted">Technicians</div>
+                    </div>
+                    <div class="col-4">
+                        <div class="small text-gold fw-bold">1 Year</div>
+                        <div class="small text-muted">Warranty</div>
+                    </div>
+                </div>
+                <button class="neumorphic-btn neumorphic-btn-primary w-100" onclick="requestServiceQuote('electrical_maintenance')">
+                    <i class="fas fa-clipboard me-2"></i>Request Quote
+                </button>
+            </div>
+
+            <!-- Energy Storage Solutions -->
+            <div class="service-card" data-category="residential commercial" data-aos="fade-up" data-aos-delay="400">
+                <div class="service-icon">
+                    <i class="fas fa-battery-full"></i>
+                </div>
+                <h4 class="mb-3">Energy Storage Solutions</h4>
+                <p class="text-muted mb-4">
+                    Advanced battery storage systems for backup power and energy independence. 
+                    Tesla Powerwall, LG Chem, and other premium brands.
+                </p>
+                <ul class="list-unstyled mb-4">
+                    <li><i class="fas fa-check text-sustainable-green me-2"></i>Backup power systems</li>
+                    <li><i class="fas fa-check text-sustainable-green me-2"></i>Grid independence</li>
+                    <li><i class="fas fa-check text-sustainable-green me-2"></i>Smart energy management</li>
+                    <li><i class="fas fa-check text-sustainable-green me-2"></i>Mobile monitoring</li>
+                </ul>
+                <div class="row text-center mb-4">
+                    <div class="col-4">
+                        <div class="small text-sustainable-green fw-bold">5-100kWh</div>
+                        <div class="small text-muted">Capacity</div>
+                    </div>
+                    <div class="col-4">
+                        <div class="small text-sustainable-green fw-bold">10 Years</div>
+                        <div class="small text-muted">Warranty</div>
+                    </div>
+                    <div class="col-4">
+                        <div class="small text-sustainable-green fw-bold">95%</div>
+                        <div class="small text-muted">Efficiency</div>
+                    </div>
+                </div>
+                <button class="neumorphic-btn neumorphic-btn-primary w-100" onclick="requestServiceQuote('energy_storage')">
+                    <i class="fas fa-clipboard me-2"></i>Request Quote
+                </button>
+            </div>
+
+            <!-- Smart Home Integration -->
+            <div class="service-card" data-category="residential" data-aos="fade-up" data-aos-delay="500">
+                <div class="service-icon">
+                    <i class="fas fa-home"></i>
+                </div>
+                <h4 class="mb-3">Smart Home Integration</h4>
+                <p class="text-muted mb-4">
+                    Intelligent energy management systems that optimize solar production, 
+                    storage, and consumption for maximum efficiency.
+                </p>
+                <ul class="list-unstyled mb-4">
+                    <li><i class="fas fa-check text-sustainable-green me-2"></i>Energy monitoring</li>
+                    <li><i class="fas fa-check text-sustainable-green me-2"></i>Automated controls</li>
+                    <li><i class="fas fa-check text-sustainable-green me-2"></i>Mobile app integration</li>
+                    <li><i class="fas fa-check text-sustainable-green me-2"></i>Voice control support</li>
+                </ul>
+                <div class="row text-center mb-4">
+                    <div class="col-4">
+                        <div class="small text-energy-blue fw-bold">Cloud</div>
+                        <div class="small text-muted">Based</div>
+                    </div>
+                    <div class="col-4">
+                        <div class="small text-energy-blue fw-bold">Real-time</div>
+                        <div class="small text-muted">Monitoring</div>
+                    </div>
+                    <div class="col-4">
+                        <div class="small text-energy-blue fw-bold">AI</div>
+                        <div class="small text-muted">Optimization</div>
+                    </div>
+                </div>
+                <button class="neumorphic-btn neumorphic-btn-primary w-100" onclick="requestServiceQuote('smart_home')">
+                    <i class="fas fa-clipboard me-2"></i>Request Quote
+                </button>
+            </div>
+
+            <!-- EV Charging Stations -->
+            <div class="service-card" data-category="residential commercial" data-aos="fade-up" data-aos-delay="600">
+                <div class="service-icon">
+                    <i class="fas fa-charging-station"></i>
+                </div>
+                <h4 class="mb-3">EV Charging Stations</h4>
+                <p class="text-muted mb-4">
+                    Solar-powered electric vehicle charging solutions for homes and businesses. 
+                    Charge your EV with clean, renewable energy.
+                </p>
+                <ul class="list-unstyled mb-4">
+                    <li><i class="fas fa-check text-sustainable-green me-2"></i>Level 2 AC charging</li>
+                    <li><i class="fas fa-check text-sustainable-green me-2"></i>DC fast charging</li>
+                    <li><i class="fas fa-check text-sustainable-green me-2"></i>Smart scheduling</li>
+                    <li><i class="fas fa-check text-sustainable-green me-2"></i>Payment integration</li>
+                </ul>
+                <div class="row text-center mb-4">
+                    <div class="col-4">
+                        <div class="small text-gold fw-bold">7-22kW</div>
+                        <div class="small text-muted">Power</div>
+                    </div>
+                    <div class="col-4">
+                        <div class="small text-gold fw-bold">Type 2</div>
+                        <div class="small text-muted">Connector</div>
+                    </div>
+                    <div class="col-4">
+                        <div class="small text-gold fw-bold">RFID</div>
+                        <div class="small text-muted">Access</div>
+                    </div>
+                </div>
+                <button class="neumorphic-btn neumorphic-btn-primary w-100" onclick="requestServiceQuote('ev_charging')">
+                    <i class="fas fa-clipboard me-2"></i>Request Quote
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Service Calculator -->
+<section class="section-padding bg-light" id="service-calculator">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="calculator-widget">
+                    <div class="text-center mb-4">
+                        <h3 class="mb-3">
+                            <i class="fas fa-calculator text-solar-orange me-2"></i>
+                            Advanced Solar Calculator
+                        </h3>
+                        <p class="text-muted">Get detailed calculations for your solar investment</p>
+                    </div>
+                    
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="calculator-input-group">
+                                <label class="form-label">Property Type</label>
+                                <select id="property-type-advanced" class="neumorphic-select">
+                                    <option value="residential">Residential</option>
+                                    <option value="commercial">Commercial</option>
+                                    <option value="industrial">Industrial</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="calculator-input-group">
+                                <label class="form-label">Monthly Bill (AED)</label>
+                                <input type="number" id="advanced-monthly-bill" class="neumorphic-input" placeholder="e.g., 1200">
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="calculator-input-group">
+                                <label class="form-label">Property Size (sqm)</label>
+                                <input type="number" id="advanced-property-size" class="neumorphic-input" placeholder="e.g., 300">
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="calculator-input-group">
+                                <label class="form-label">Roof Orientation</label>
+                                <select id="roof-orientation" class="neumorphic-select">
+                                    <option value="south">South Facing</option>
+                                    <option value="southwest">Southwest</option>
+                                    <option value="southeast">Southeast</option>
+                                    <option value="east">East Facing</option>
+                                    <option value="west">West Facing</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <button type="button" id="advanced-calculate" class="neumorphic-btn neumorphic-btn-primary w-100">
+                                <i class="fas fa-calculator me-2"></i>Calculate Advanced Savings
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div id="advanced-results" class="mt-4" style="display: none;">
+                        <!-- Results will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Process Timeline -->
+<section class="section-padding">
+    <div class="container">
+        <div class="text-center mb-5 fade-in">
+            <h2 class="display-5 fw-bold mb-3">Our Installation Process</h2>
+            <p class="lead text-muted">Step-by-step journey from consultation to activation</p>
+        </div>
+        
+        <div class="row">
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="timeline-item text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon mx-auto mb-3">
+                        <span class="fw-bold">1</span>
+                    </div>
+                    <h5 class="mb-3">Consultation & Assessment</h5>
+                    <p class="text-muted">
+                        Free site visit and energy audit to understand your needs 
+                        and evaluate solar potential.
+                    </p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="timeline-item text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon mx-auto mb-3">
+                        <span class="fw-bold">2</span>
+                    </div>
+                    <h5 class="mb-3">Custom Design</h5>
+                    <p class="text-muted">
+                        Detailed system design with 3D modeling, 
+                        financial projections, and permit applications.
+                    </p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="timeline-item text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon mx-auto mb-3">
+                        <span class="fw-bold">3</span>
+                    </div>
+                    <h5 class="mb-3">Professional Installation</h5>
+                    <p class="text-muted">
+                        Certified technicians install your system with 
+                        minimal disruption to your daily routine.
+                    </p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="timeline-item text-center" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-icon mx-auto mb-3">
+                        <span class="fw-bold">4</span>
+                    </div>
+                    <h5 class="mb-3">Activation & Monitoring</h5>
+                    <p class="text-muted">
+                        System commissioning, utility connection, 
+                        and ongoing performance monitoring.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Service Comparison Tool -->
+<section class="section-padding bg-light">
+    <div class="container">
+        <div class="text-center mb-5 fade-in">
+            <h2 class="display-5 fw-bold mb-3">Compare Our Services</h2>
+            <p class="lead text-muted">Find the perfect solution for your energy needs</p>
+        </div>
+        
+        <div class="neumorphic-card">
+            <div class="table-responsive">
+                <table class="table table-borderless">
+                    <thead>
+                        <tr>
+                            <th class="fw-bold">Feature</th>
+                            <th class="text-center fw-bold text-solar-orange">Residential</th>
+                            <th class="text-center fw-bold text-energy-blue">Commercial</th>
+                            <th class="text-center fw-bold text-sustainable-green">Industrial</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>System Size</td>
+                            <td class="text-center">3-10 kW</td>
+                            <td class="text-center">50-500 kW</td>
+                            <td class="text-center">1-50 MW</td>
+                        </tr>
+                        <tr>
+                            <td>Installation Time</td>
+                            <td class="text-center">1-2 days</td>
+                            <td class="text-center">1-2 weeks</td>
+                            <td class="text-center">2-6 months</td>
+                        </tr>
+                        <tr>
+                            <td>Warranty</td>
+                            <td class="text-center">25 years</td>
+                            <td class="text-center">25 years</td>
+                            <td class="text-center">25 years</td>
+                        </tr>
+                        <tr>
+                            <td>Financing Options</td>
+                            <td class="text-center"><i class="fas fa-check text-success"></i></td>
+                            <td class="text-center"><i class="fas fa-check text-success"></i></td>
+                            <td class="text-center"><i class="fas fa-check text-success"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Monitoring</td>
+                            <td class="text-center">Mobile App</td>
+                            <td class="text-center">Web Portal</td>
+                            <td class="text-center">Enterprise Dashboard</td>
+                        </tr>
+                        <tr>
+                            <td>Support</td>
+                            <td class="text-center">Business Hours</td>
+                            <td class="text-center">24/7</td>
+                            <td class="text-center">Dedicated Account Manager</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+// Service filtering functionality
+document.addEventListener('DOMContentLoaded', function() {
+    const filterButtons = document.querySelectorAll('[data-filter]');
+    const serviceCards = document.querySelectorAll('.service-card');
+    
+    filterButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            const filter = button.getAttribute('data-filter');
+            
+            // Update active button
+            filterButtons.forEach(btn => btn.classList.remove('active'));
+            button.classList.add('active');
+            
+            // Filter cards
+            serviceCards.forEach(card => {
+                const categories = card.getAttribute('data-category') || '';
+                if (filter === 'all' || categories.includes(filter)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+    });
+    
+    // Advanced calculator
+    document.getElementById('advanced-calculate')?.addEventListener('click', calculateAdvancedSavings);
+});
+
+function calculateAdvancedSavings() {
+    const propertyType = document.getElementById('property-type-advanced').value;
+    const monthlyBill = parseFloat(document.getElementById('advanced-monthly-bill').value || 0);
+    const propertySize = parseFloat(document.getElementById('advanced-property-size').value || 0);
+    const roofOrientation = document.getElementById('roof-orientation').value;
+    
+    if (monthlyBill <= 0 || propertySize <= 0) {
+        showAlert('Please enter valid values for monthly bill and property size.', 'error');
+        return;
+    }
+    
+    // Calculate orientation multiplier
+    const orientationMultipliers = {
+        south: 1.0,
+        southwest: 0.95,
+        southeast: 0.95,
+        east: 0.85,
+        west: 0.85
+    };
+    
+    const orientationMultiplier = orientationMultipliers[roofOrientation] || 1.0;
+    
+    // Property type multipliers
+    const propertyMultipliers = {
+        residential: 1.0,
+        commercial: 1.2,
+        industrial: 1.5
+    };
+    
+    const propertyMultiplier = propertyMultipliers[propertyType] || 1.0;
+    
+    // Advanced calculations
+    const dailyProduction = propertySize * 5.5 * 0.20 * 0.85 * orientationMultiplier * propertyMultiplier;
+    const monthlyProduction = dailyProduction * 30;
+    const monthlySavings = monthlyProduction * 0.38;
+    const annualSavings = monthlySavings * 12;
+    
+    // System cost varies by property type
+    const costPerWatt = propertyType === 'residential' ? 1.5 : propertyType === 'commercial' ? 1.2 : 1.0;
+    const systemCost = propertySize * costPerWatt * 1000;
+    const paybackYears = systemCost / annualSavings;
+    
+    // CO2 savings
+    const annualCO2Savings = monthlyProduction * 12 * 0.4;
+    
+    // ROI calculation
+    const roi = (annualSavings / systemCost) * 100;
+    
+    const resultsHtml = `
+        <h5 class="text-center mb-4">Advanced Calculation Results</h5>
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <div class="calculator-result-item">
+                    <div class="calculator-result-value">${monthlySavings.toFixed(0)}</div>
+                    <div class="calculator-result-label">Monthly Savings (AED)</div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-3">
+                <div class="calculator-result-item">
+                    <div class="calculator-result-value">${annualSavings.toFixed(0)}</div>
+                    <div class="calculator-result-label">Annual Savings (AED)</div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-3">
+                <div class="calculator-result-item">
+                    <div class="calculator-result-value">${paybackYears.toFixed(1)}</div>
+                    <div class="calculator-result-label">Payback Period (Years)</div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-3">
+                <div class="calculator-result-item">
+                    <div class="calculator-result-value">${roi.toFixed(1)}%</div>
+                    <div class="calculator-result-label">Annual ROI</div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-3">
+                <div class="calculator-result-item">
+                    <div class="calculator-result-value">${annualCO2Savings.toFixed(0)}</div>
+                    <div class="calculator-result-label">CO₂ Savings (kg/year)</div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-3">
+                <div class="calculator-result-item">
+                    <div class="calculator-result-value">${systemCost.toFixed(0)}</div>
+                    <div class="calculator-result-label">Est. System Cost (AED)</div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-4">
+            <button class="neumorphic-btn neumorphic-btn-primary" onclick="requestDetailedQuote()">
+                <i class="fas fa-file-invoice me-2"></i>Get Detailed Quote
+            </button>
+        </div>
+    `;
+    
+    document.getElementById('advanced-results').innerHTML = resultsHtml;
+    document.getElementById('advanced-results').style.display = 'block';
+}
+
+function requestServiceQuote(serviceType) {
+    // Store service type and redirect to contact page
+    localStorage.setItem('selectedService', serviceType);
+    window.location.href = '/contact';
+}
+
+function requestDetailedQuote() {
+    // Store advanced calculation data and redirect
+    const calculationData = {
+        propertyType: document.getElementById('property-type-advanced').value,
+        monthlyBill: document.getElementById('advanced-monthly-bill').value,
+        propertySize: document.getElementById('advanced-property-size').value,
+        roofOrientation: document.getElementById('roof-orientation').value
+    };
+    localStorage.setItem('calculationData', JSON.stringify(calculationData));
+    window.location.href = '/contact';
+}
+</script>
+{% endblock %}

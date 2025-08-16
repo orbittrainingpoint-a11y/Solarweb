@@ -1,0 +1,438 @@
+/* Neumorphism Design System */
+:root {
+    /* Colors */
+    --neumorphism-bg: #F0F0F3;
+    --neumorphism-shadow-light: #FFFFFF;
+    --neumorphism-shadow-dark: #D1D9E6;
+    --solar-orange: #FF9A00;
+    --energy-blue: #0078D4;
+    --sustainable-green: #4CAF50;
+    --gold-accent: #FFC107;
+    --text-primary: #2C3E50;
+    --text-secondary: #7F8C8D;
+    
+    /* Shadows */
+    --shadow-neumorphic: 20px 20px 60px #D1D9E6, -20px -20px 60px #FFFFFF;
+    --shadow-inset: inset 20px 20px 60px #D1D9E6, inset -20px -20px 60px #FFFFFF;
+    --shadow-pressed: inset 8px 8px 16px #D1D9E6, inset -8px -8px 16px #FFFFFF;
+    --shadow-subtle: 8px 8px 16px #D1D9E6, -8px -8px 16px #FFFFFF;
+    --shadow-hover: 15px 15px 30px #D1D9E6, -15px -15px 30px #FFFFFF;
+}
+
+body {
+    background-color: var(--neumorphism-bg);
+    font-family: 'Open Sans', sans-serif;
+    color: var(--text-primary);
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+}
+
+/* Neumorphic Card Base */
+.neumorphic-card {
+    background: var(--neumorphism-bg);
+    border-radius: 20px;
+    box-shadow: var(--shadow-neumorphic);
+    padding: 2rem;
+    margin: 1rem;
+    transition: all 0.3s ease;
+}
+
+.neumorphic-card:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-2px);
+}
+
+.neumorphic-card-pressed {
+    background: var(--neumorphism-bg);
+    border-radius: 20px;
+    box-shadow: var(--shadow-pressed);
+    padding: 2rem;
+    margin: 1rem;
+}
+
+/* Neumorphic Buttons */
+.neumorphic-btn {
+    background: var(--neumorphism-bg);
+    border: none;
+    border-radius: 15px;
+    box-shadow: var(--shadow-subtle);
+    padding: 12px 30px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    color: var(--text-primary);
+}
+
+.neumorphic-btn:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-2px);
+    color: var(--text-primary);
+    text-decoration: none;
+}
+
+.neumorphic-btn:active {
+    box-shadow: var(--shadow-pressed);
+    transform: translateY(0);
+}
+
+.neumorphic-btn-primary {
+    background: linear-gradient(135deg, var(--solar-orange), #FF8C00);
+    color: white;
+    box-shadow: var(--shadow-subtle);
+}
+
+.neumorphic-btn-primary:hover {
+    color: white;
+    box-shadow: var(--shadow-hover);
+}
+
+.neumorphic-btn-secondary {
+    background: linear-gradient(135deg, var(--energy-blue), #0066CC);
+    color: white;
+    box-shadow: var(--shadow-subtle);
+}
+
+.neumorphic-btn-secondary:hover {
+    color: white;
+    box-shadow: var(--shadow-hover);
+}
+
+/* Neumorphic Form Elements */
+.neumorphic-input {
+    background: var(--neumorphism-bg);
+    border: none;
+    border-radius: 15px;
+    box-shadow: var(--shadow-inset);
+    padding: 15px 20px;
+    width: 100%;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    color: var(--text-primary);
+}
+
+.neumorphic-input:focus {
+    outline: none;
+    box-shadow: var(--shadow-inset), 0 0 0 3px rgba(255, 154, 0, 0.3);
+}
+
+.neumorphic-select {
+    background: var(--neumorphism-bg);
+    border: none;
+    border-radius: 15px;
+    box-shadow: var(--shadow-inset);
+    padding: 15px 20px;
+    width: 100%;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    color: var(--text-primary);
+}
+
+.neumorphic-textarea {
+    background: var(--neumorphism-bg);
+    border: none;
+    border-radius: 15px;
+    box-shadow: var(--shadow-inset);
+    padding: 15px 20px;
+    width: 100%;
+    min-height: 120px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    resize: vertical;
+    color: var(--text-primary);
+    font-family: 'Open Sans', sans-serif;
+}
+
+.neumorphic-textarea:focus {
+    outline: none;
+    box-shadow: var(--shadow-inset), 0 0 0 3px rgba(255, 154, 0, 0.3);
+}
+
+/* Calculator Widget */
+.calculator-widget {
+    background: var(--neumorphism-bg);
+    border-radius: 25px;
+    box-shadow: var(--shadow-neumorphic);
+    padding: 2.5rem;
+    margin: 2rem 0;
+}
+
+.calculator-result {
+    background: var(--neumorphism-bg);
+    border-radius: 20px;
+    box-shadow: var(--shadow-inset);
+    padding: 1.5rem;
+    margin-top: 1rem;
+    text-align: center;
+}
+
+/* Navigation */
+.neumorphic-navbar {
+    background: var(--neumorphism-bg);
+    box-shadow: 0 8px 32px rgba(209, 217, 230, 0.8);
+    backdrop-filter: blur(10px);
+    border: none;
+    padding: 1rem 0;
+}
+
+.neumorphic-nav-link {
+    background: var(--neumorphism-bg);
+    border-radius: 12px;
+    box-shadow: var(--shadow-subtle);
+    padding: 8px 16px;
+    margin: 0 5px;
+    transition: all 0.3s ease;
+    color: var(--text-primary);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.neumorphic-nav-link:hover {
+    box-shadow: var(--shadow-hover);
+    color: var(--solar-orange);
+    text-decoration: none;
+    transform: translateY(-1px);
+}
+
+.neumorphic-nav-link.active {
+    box-shadow: var(--shadow-pressed);
+    color: var(--solar-orange);
+}
+
+/* Progress Bar */
+.neumorphic-progress {
+    background: var(--neumorphism-bg);
+    border-radius: 15px;
+    box-shadow: var(--shadow-inset);
+    height: 20px;
+    overflow: hidden;
+}
+
+.neumorphic-progress-bar {
+    background: linear-gradient(90deg, var(--solar-orange), var(--energy-blue));
+    height: 100%;
+    border-radius: 15px;
+    box-shadow: 0 2px 10px rgba(255, 154, 0, 0.3);
+    transition: width 0.6s ease;
+}
+
+/* Service Cards */
+.service-card {
+    background: var(--neumorphism-bg);
+    border-radius: 25px;
+    box-shadow: var(--shadow-neumorphic);
+    padding: 2rem;
+    margin: 1rem 0;
+    text-align: center;
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+.service-card:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-5px);
+}
+
+.service-card .service-icon {
+    width: 80px;
+    height: 80px;
+    background: var(--neumorphism-bg);
+    border-radius: 50%;
+    box-shadow: var(--shadow-neumorphic);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    font-size: 2rem;
+    color: var(--solar-orange);
+    transition: all 0.3s ease;
+}
+
+.service-card:hover .service-icon {
+    box-shadow: var(--shadow-hover);
+    transform: scale(1.1);
+}
+
+/* Stats Counter */
+.stats-counter {
+    background: var(--neumorphism-bg);
+    border-radius: 20px;
+    box-shadow: var(--shadow-neumorphic);
+    padding: 2rem;
+    text-align: center;
+    margin: 1rem 0;
+}
+
+.stats-number {
+    font-size: 3rem;
+    font-weight: bold;
+    background: linear-gradient(135deg, var(--solar-orange), var(--energy-blue));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Hero Section */
+.hero-section {
+    background: var(--neumorphism-bg);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.hero-content {
+    background: var(--neumorphism-bg);
+    border-radius: 30px;
+    box-shadow: var(--shadow-neumorphic);
+    padding: 3rem;
+    backdrop-filter: blur(10px);
+}
+
+/* Timeline */
+.timeline-item {
+    background: var(--neumorphism-bg);
+    border-radius: 20px;
+    box-shadow: var(--shadow-neumorphic);
+    padding: 1.5rem;
+    margin: 1rem 0;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.timeline-item:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateX(10px);
+}
+
+/* Testimonial Cards */
+.testimonial-card {
+    background: var(--neumorphism-bg);
+    border-radius: 25px;
+    box-shadow: var(--shadow-neumorphic);
+    padding: 2rem;
+    margin: 1rem;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.testimonial-avatar {
+    width: 80px;
+    height: 80px;
+    background: var(--neumorphism-bg);
+    border-radius: 50%;
+    box-shadow: var(--shadow-neumorphic);
+    margin: 0 auto 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: var(--energy-blue);
+}
+
+/* Product Cards */
+.product-card {
+    background: var(--neumorphism-bg);
+    border-radius: 25px;
+    box-shadow: var(--shadow-neumorphic);
+    overflow: hidden;
+    transition: all 0.4s ease;
+    margin: 1rem 0;
+}
+
+.product-card:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-5px);
+}
+
+.product-image {
+    background: var(--neumorphism-bg);
+    border-radius: 20px;
+    box-shadow: var(--shadow-inset);
+    padding: 1rem;
+    margin: 1rem;
+    text-align: center;
+}
+
+/* Floating Action Button */
+.floating-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    background: var(--neumorphism-bg);
+    border-radius: 50%;
+    box-shadow: var(--shadow-neumorphic);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--solar-orange);
+    font-size: 1.5rem;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+.floating-btn:hover {
+    box-shadow: var(--shadow-hover);
+    transform: scale(1.1);
+    color: var(--solar-orange);
+    text-decoration: none;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .neumorphic-card {
+        margin: 0.5rem;
+        padding: 1.5rem;
+    }
+    
+    .calculator-widget {
+        padding: 1.5rem;
+        margin: 1rem 0;
+    }
+    
+    .hero-content {
+        padding: 2rem;
+        margin: 1rem;
+    }
+    
+    .floating-btn {
+        width: 50px;
+        height: 50px;
+        font-size: 1.2rem;
+        bottom: 20px;
+        right: 20px;
+    }
+}
+
+/* Animation Classes */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.scale-in {
+    transform: scale(0.8);
+    opacity: 0;
+    transition: all 0.5s ease;
+}
+
+.scale-in.visible {
+    transform: scale(1);
+    opacity: 1;
+}
